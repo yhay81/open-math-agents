@@ -182,3 +182,88 @@ theorem doubling_growth {k : ℕ} (hk : 3 ≤ k) (n : ℕ) :
     (fun _ _ h => two_block hk h) n
 
 end Erdos142Doubling
+namespace Erdos142Doubling
+
+open Erdos142 OMA.R_Erdos142_erdos_142_variants_lower_R3
+
+/-- A positive linear combination of exact interval inequalities at 39 pairs of grid sites. -/
+theorem thirteen_eighths_certificate (f : ℕ → ℕ) (hm : Monotone f)
+    (hs : ∀ a b, f (a + b) ≤ f a + f b)
+    (hp : ∀ a b, b ≤ a → f a + f b ≤ f (2 * a + b)) :
+    8595 * f 786432 ≤ 8594 * f 1277952 := by
+  have h1 : f 187572 ≤ f 188496 := hm (by decide : 187572 ≤ 188496)
+  have h2 : f 33495 ≤ f 17864 + f 15631 := hs 17864 15631
+  have h3 : f 107184 ≤ f 53592 + f 53592 := hs 53592 53592
+  have h4 : f 107184 ≤ f 62524 + f 44660 := hs 62524 44660
+  have h5 : f 107184 ≤ f 66990 + f 40194 := hs 66990 40194
+  have h6 : f 107184 ≤ f 71456 + f 35728 := hs 71456 35728
+  have h7 : f 107184 ≤ f 73689 + f 33495 := hs 73689 33495
+  have h8 : f 107184 ≤ f 75922 + f 31262 := hs 75922 31262
+  have h9 : f 107184 ≤ f 78155 + f 29029 := hs 78155 29029
+  have h10 : f 295680 ≤ f 147840 + f 147840 := hs 147840 147840
+  have h11 : f 295680 ≤ f 171072 + f 124608 := hs 171072 124608
+  have h12 : f 295680 ≤ f 182688 + f 112992 := hs 182688 112992
+  have h13 : f 295680 ≤ f 188496 + f 107184 := hs 188496 107184
+  have h14 : f 786432 ≤ f 393216 + f 393216 := hs 393216 393216
+  have h15 : f 786432 ≤ f 442368 + f 344064 := hs 442368 344064
+  have h16 : f 786432 ≤ f 466944 + f 319488 := hs 466944 319488
+  have h17 : f 786432 ≤ f 479232 + f 307200 := hs 479232 307200
+  have h18 : f 786432 ≤ f 485376 + f 301056 := hs 485376 301056
+  have h19 : f 786432 ≤ f 488448 + f 297984 := hs 488448 297984
+  have h20 : f 786432 ≤ f 489984 + f 296448 := hs 489984 296448
+  have h21 : f 786432 ≤ f 490752 + f 295680 := hs 490752 295680
+  have h22 : f 29029 + f 15631 ≤ f 73689 := hp 29029 15631 (by decide)
+  have h23 : f 29029 + f 17864 ≤ f 75922 := hp 29029 17864 (by decide)
+  have h24 : f 62524 + f 62524 ≤ f 187572 := hp 62524 62524 (by decide)
+  have h25 : f 66990 + f 53592 ≤ f 187572 := hp 66990 53592 (by decide)
+  have h26 : f 71456 + f 44660 ≤ f 187572 := hp 71456 44660 (by decide)
+  have h27 : f 73689 + f 40194 ≤ f 187572 := hp 73689 40194 (by decide)
+  have h28 : f 75922 + f 35728 ≤ f 187572 := hp 75922 35728 (by decide)
+  have h29 : f 78155 + f 31262 ≤ f 187572 := hp 78155 31262 (by decide)
+  have h30 : f 171072 + f 147840 ≤ f 489984 := hp 171072 147840 (by decide)
+  have h31 : f 182688 + f 124608 ≤ f 489984 := hp 182688 124608 (by decide)
+  have h32 : f 188496 + f 112992 ≤ f 489984 := hp 188496 112992 (by decide)
+  have h33 : f 442368 + f 393216 ≤ f 1277952 := hp 442368 393216 (by decide)
+  have h34 : f 466944 + f 344064 ≤ f 1277952 := hp 466944 344064 (by decide)
+  have h35 : f 479232 + f 319488 ≤ f 1277952 := hp 479232 319488 (by decide)
+  have h36 : f 485376 + f 307200 ≤ f 1277952 := hp 485376 307200 (by decide)
+  have h37 : f 488448 + f 301056 ≤ f 1277952 := hp 488448 301056 (by decide)
+  have h38 : f 489984 + f 297984 ≤ f 1277952 := hp 489984 297984 (by decide)
+  have h39 : f 490752 + f 296448 ≤ f 1277952 := hp 490752 296448 (by decide)
+  have block1 := (add_le_add (add_le_add (Nat.mul_le_mul_left 108 h1) (add_le_add (Nat.mul_le_mul_left 8 h2) (Nat.mul_le_mul_left 8 h3))) (add_le_add (Nat.mul_le_mul_left 24 h4) (add_le_add (Nat.mul_le_mul_left 16 h5) (Nat.mul_le_mul_left 24 h6))))
+  have block2 := (add_le_add (add_le_add (Nat.mul_le_mul_left 8 h7) (add_le_add (Nat.mul_le_mul_left 16 h8) (Nat.mul_le_mul_left 16 h9))) (add_le_add (Nat.mul_le_mul_left 110 h10) (add_le_add (Nat.mul_le_mul_left 220 h11) (Nat.mul_le_mul_left 220 h12))))
+  have block3 := (add_le_add (add_le_add (Nat.mul_le_mul_left 112 h13) (add_le_add (Nat.mul_le_mul_left 661 h14) (Nat.mul_le_mul_left 1322 h15))) (add_le_add (Nat.mul_le_mul_left 1322 h16) (add_le_add (Nat.mul_le_mul_left 1322 h17) (Nat.mul_le_mul_left 1322 h18))))
+  have block4 := (add_le_add (add_le_add (Nat.mul_le_mul_left 1322 h19) (add_le_add (Nat.mul_le_mul_left 662 h20) (Nat.mul_le_mul_left 662 h21))) (add_le_add (Nat.mul_le_mul_left 8 h22) (add_le_add (Nat.mul_le_mul_left 8 h23) (Nat.mul_le_mul_left 12 h24))))
+  have block5 := (add_le_add (add_le_add (Nat.mul_le_mul_left 16 h25) (add_le_add (Nat.mul_le_mul_left 24 h26) (Nat.mul_le_mul_left 16 h27))) (add_le_add (Nat.mul_le_mul_left 24 h28) (add_le_add (Nat.mul_le_mul_left 16 h29) (Nat.mul_le_mul_left 220 h30))))
+  have block6 := (add_le_add (add_le_add (Nat.mul_le_mul_left 220 h31) (add_le_add (Nat.mul_le_mul_left 220 h32) (Nat.mul_le_mul_left 1322 h33))) (add_le_add (Nat.mul_le_mul_left 1322 h34) (add_le_add (Nat.mul_le_mul_left 1322 h35) (Nat.mul_le_mul_left 1322 h36))))
+  have block7 := (add_le_add (Nat.mul_le_mul_left 1322 h37) (add_le_add (Nat.mul_le_mul_left 1322 h38) (Nat.mul_le_mul_left 662 h39)))
+  have combined := (add_le_add (add_le_add block1 (add_le_add block2 block3)) (add_le_add (add_le_add block4 block5) (add_le_add block6 block7)))
+  clear * - combined
+  omega
+
+/-- Growth at dilation 13/8 on multiples of 786432 for every progression length at least three. -/
+theorem thirteen_eighths_multiple {k : ℕ} (hk : 3 ≤ k) (m : ℕ) :
+    8595 * r k (786432 * m) ≤ 8594 * r k (1277952 * m) := by
+  apply thirteen_eighths_certificate (fun i => r k (i * m))
+  · intro a b h
+    exact r_mono (by omega) (Nat.mul_le_mul_right m h)
+  · intro a b
+    simpa only [Nat.add_mul] using r_add_le (k := k) (by omega) (a*m) (b*m)
+  · intro a b h
+    apply two_block_le hk (Nat.mul_le_mul_right m h)
+    rw [Nat.add_mul, Nat.mul_assoc]
+    omega
+
+/-- A bounded remainder gives an explicit estimate on every integer argument. -/
+theorem thirteen_eighths_remainder {k : ℕ} (hk : 3 ≤ k) (n : ℕ) :
+    8595 * r k n ≤ 8594 * r k (13 * n / 8) + 8595 * r k 786431 := by
+  let m := n / 786432
+  have near : n ≤ 786432 * m + 786431 := by dsimp [m]; omega
+  have fits : 1277952 * m ≤ 13 * n / 8 := by dsimp [m]; omega
+  have cut := (r_mono (k := k) (by omega) near).trans
+    (r_add_le (k := k) (by omega) (786432*m) 786431)
+  have extended := r_mono (k := k) (by omega) fits
+  have gain := thirteen_eighths_multiple hk m
+  omega
+
+end Erdos142Doubling

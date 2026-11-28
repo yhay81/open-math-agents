@@ -6,6 +6,8 @@ Write `r k N` for the largest number of points one can choose in `[1,N]` while a
 
 For every integer length $n$ and every progression length $k \ge 3$, we prove $137r_k(2n) \ge 160r_k(n)$. For $k=3$ the multiplier $160/137$ exceeds the $7/6$ multiplier in @Deldor14’s earlier event proof by $1/822$. This is a bound at every scale, including small lengths. [Proof and exact certificate](doubling/README.md) · [Lean theorem](Doubling.lean)
 
+For the shorter dilation $13/8$, a separate certificate gives $8594r_k(13n/8) \ge 8595r_k(n)$ when $786432$ divides $n$. For each fixed $k\ge3$ this yields a lower limit of at least $8595/8594$ for the ratio at all integer lengths. [Shorter dilation and certificate](dilation/README.md)
+
 A second paper proof extends the earlier below-golden-ratio argument to all $k\ge3$ with a common gain and starting scale. It reduces the Fibonacci dilation from $F_{172}/F_{171}$ to the slightly smaller $F_{102}/F_{101}$. A finite mixed-radix sphere supplies the strict inequality; two integer computations confirm its cardinality. The compactness argument is written out in the note. [Below-golden-ratio growth](golden/README.md)
 
 ## Six-term progressions
