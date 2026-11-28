@@ -55,8 +55,8 @@ theorem short_cyclic {p L : ℕ} (hL : 2*L < p) (A : Finset ℕ)
     exact (add_left_cancel (show a+d=a+0 by simpa using ey.symm) : d=0)
 
 /-- A cyclically four-free fiber retaining a constant fraction of the true extremal density. -/
-theorem prime_fiber (n p : ℕ) (hp : 8 ≤ p) (hn : p ≤ n) :
-    ∃ S : Finset (ZMod p),
+theorem prime_fiber_large (n p : ℕ) (hp : 8 ≤ p) (hn : p ≤ n) :
+    ∃ S : Finset (ZMod p), 2≤S.card ∧
       (∀ a d : ZMod p, (∀ i:ℕ, i<4 → a+(i:ZMod p)*d∈S) → d=0) ∧
       p * r 4 n ≤ 16*n*S.card := by
   let L := p/4
@@ -64,7 +64,16 @@ theorem prime_fiber (n p : ℕ) (hp : 8 ≤ p) (hn : p ≤ n) :
   have small : 2*L < p := by dsimp [L]; omega
   obtain ⟨A,hA,hf,hcard⟩ := exists_maximizer (by decide : 1<4) L
   obtain ⟨card,free⟩ := short_cyclic small A hA hf
-  refine ⟨A.image _,free,?_⟩
+  have pairfree : ((Icc 1 2 : Finset ℕ) : Set ℕ).IsAPOfLengthFree 4 := by
+    apply (apFree_iff (by decide : 1<4)).mpr
+    rintro ⟨a,d,hd,terms⟩
+    have h₀ := (mem_Icc.mp (terms 0 (by decide))).1
+    have h₃ := (mem_Icc.mp (terms 3 (by decide))).2
+    omega
+  have hcard2 := card_le_r (S:=Icc 1 2) (N:=2) (k:=4) (by rfl) pairfree
+  norm_num [Nat.card_Icc] at hcard2
+  have two : 2 ≤ r 4 L := hcard2.trans (r_mono (by decide : 1<4) (by dsimp [L]; omega))
+  refine ⟨A.image _,by rw [card,←hcard]; exact two,free,?_⟩
   rw [card,←hcard]
   let t := n/L+1
   have cover : n≤t*L := by
@@ -86,6 +95,13 @@ theorem prime_fiber (n p : ℕ) (hp : 8 ≤ p) (hn : p ≤ n) :
     _ ≤ (8*L)*(t*r 4 L) := Nat.mul_le_mul_right _ hpL
     _ = 8*(t*L)*r 4 L := by ring
     _ ≤ 16*n*r 4 L := Nat.mul_le_mul_right _ (by omega)
+
+theorem prime_fiber (n p : ℕ) (hp : 8 ≤ p) (hn : p ≤ n) :
+    ∃ S : Finset (ZMod p),
+      (∀ a d : ZMod p, (∀ i:ℕ, i<4 → a+(i:ZMod p)*d∈S) → d=0) ∧
+      p * r 4 n ≤ 16*n*S.card := by
+  obtain ⟨S,_,hf,cap⟩ := prime_fiber_large n p hp hn
+  exact ⟨S,hf,cap⟩
 
 /-- The prime can be fitted to the modulus window required by the official geometric lift. -/
 theorem bertrand_scale (n K b : ℕ) (hK : 0<K) (hb : 0<b)

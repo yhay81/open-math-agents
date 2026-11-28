@@ -1,0 +1,1 @@
+114 possible one-sided endpoint masks; 5149 reflected pairs; 10208 parity branches. All forced sites and forced holes agree.
