@@ -41,3 +41,5 @@ $$
 For $s=0$ only $U_{m,q}$ is used. Each direct fine dual can tighten the inherited upper for its count; missing fine duals can always use the inherited value. Applying the phase integral once more then covers every real cutoff.
 
 Using all certificates at $m=256$ plus five direct fine counts at $n=512$ gives the global rational upper $1946228011/6400000000=0.30409812671875$. Its largest integer entry is at count 215. Use the independent verifier with arguments `../candidate-session 256 --refine 512` to replay the full bound.
+
+Adding three direct duals at cutoffs 430, 431, 432 for n=1024 gives the global upper 7784889931/25600000000 = 0.3040972629296875, attained by the certificate envelope at count 431. For the packaged data use `python3 verify_six_width_duals.py cert 256 --refine 512 1024` from the directory containing this file.

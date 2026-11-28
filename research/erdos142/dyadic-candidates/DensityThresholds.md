@@ -21,7 +21,11 @@ There is also a converse test. The following are equivalent.
 1. r₅(2ʲ) is within constant factors of 2ʲ j^(1/6)·2^(−6j^(1/3)).
 2. T₅(m)=m³/216+(m² log₂m)/144+O(m²).
 
-This example calibrates the inverse test at O'Bryant’s explicit coefficient. Hunter §5.2 states without a proof there that a modification of the final bootstrapping stage improves this exponential coefficient by a fixed factor for all k≥3. If that statement applies as written, the displayed assertions (1) and (2) are both false for k=5 and the one-sided liminf in fact diverges. The equivalence and the explicit one-sided estimate using O'Bryant remain valid. The same threshold test applies with a smaller coefficient. [Hunter, §5.2](https://arxiv.org/html/2401.16106v2#S5.SS2)
+The improved interval construction rules out both assertions at coefficient 6. More precisely, set A=6(log₂(3/2))^(1/3). Its lower bound corresponds to b=−1/3 in the inverse formula below. For all large m it yields
+
+    T₅(m) ≥ A⁻³(m³−3m² log₂m) − C m².
+
+This raises the leading coefficient from 1/216 to 1/(216 log₂(3/2)). At A, any proposed polynomial prefactor jᵇ must have b≥−1/3. The two-term expansion with an O(m²) error would be necessary and sufficient for a matching estimate at b=−1/3. [Improved interval construction](FiveTermInterval.md) · [Known upper bounds for the threshold](FiveTermUpper.md)
 
 ## Proof of the inverse formula
 
