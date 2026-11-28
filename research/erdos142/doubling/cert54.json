@@ -1,0 +1,293 @@
+{
+  "grid": 54,
+  "lower_numerator": 160,
+  "lower_denominator": 137,
+  "rows": [
+    {
+      "kind": "sub",
+      "weight": 8,
+      "left": [
+        45,
+        9
+      ],
+      "right": [
+        54
+      ]
+    },
+    {
+      "kind": "sub",
+      "weight": 8,
+      "left": [
+        44,
+        10
+      ],
+      "right": [
+        54
+      ]
+    },
+    {
+      "kind": "sub",
+      "weight": 8,
+      "left": [
+        43,
+        11
+      ],
+      "right": [
+        54
+      ]
+    },
+    {
+      "kind": "sub",
+      "weight": 20,
+      "left": [
+        42,
+        12
+      ],
+      "right": [
+        54
+      ]
+    },
+    {
+      "kind": "sub",
+      "weight": 24,
+      "left": [
+        41,
+        13
+      ],
+      "right": [
+        54
+      ]
+    },
+    {
+      "kind": "sub",
+      "weight": 24,
+      "left": [
+        40,
+        14
+      ],
+      "right": [
+        54
+      ]
+    },
+    {
+      "kind": "sub",
+      "weight": 8,
+      "left": [
+        36,
+        18
+      ],
+      "right": [
+        54
+      ]
+    },
+    {
+      "kind": "sub",
+      "weight": 8,
+      "left": [
+        34,
+        20
+      ],
+      "right": [
+        54
+      ]
+    },
+    {
+      "kind": "sub",
+      "weight": 8,
+      "left": [
+        32,
+        22
+      ],
+      "right": [
+        54
+      ]
+    },
+    {
+      "kind": "sub",
+      "weight": 20,
+      "left": [
+        30,
+        24
+      ],
+      "right": [
+        54
+      ]
+    },
+    {
+      "kind": "sub",
+      "weight": 24,
+      "left": [
+        28,
+        26
+      ],
+      "right": [
+        54
+      ]
+    },
+    {
+      "kind": "two",
+      "weight": 10,
+      "left": [
+        36
+      ],
+      "right": [
+        12,
+        12
+      ]
+    },
+    {
+      "kind": "two",
+      "weight": 12,
+      "left": [
+        39
+      ],
+      "right": [
+        13,
+        13
+      ]
+    },
+    {
+      "kind": "two",
+      "weight": 8,
+      "left": [
+        37
+      ],
+      "right": [
+        14,
+        9
+      ]
+    },
+    {
+      "kind": "two",
+      "weight": 8,
+      "left": [
+        38
+      ],
+      "right": [
+        14,
+        10
+      ]
+    },
+    {
+      "kind": "two",
+      "weight": 8,
+      "left": [
+        39
+      ],
+      "right": [
+        14,
+        11
+      ]
+    },
+    {
+      "kind": "two",
+      "weight": 9,
+      "left": [
+        108
+      ],
+      "right": [
+        36,
+        36
+      ]
+    },
+    {
+      "kind": "two",
+      "weight": 8,
+      "left": [
+        108
+      ],
+      "right": [
+        37,
+        34
+      ]
+    },
+    {
+      "kind": "two",
+      "weight": 8,
+      "left": [
+        108
+      ],
+      "right": [
+        38,
+        32
+      ]
+    },
+    {
+      "kind": "two",
+      "weight": 20,
+      "left": [
+        108
+      ],
+      "right": [
+        39,
+        30
+      ]
+    },
+    {
+      "kind": "two",
+      "weight": 24,
+      "left": [
+        108
+      ],
+      "right": [
+        40,
+        28
+      ]
+    },
+    {
+      "kind": "two",
+      "weight": 24,
+      "left": [
+        108
+      ],
+      "right": [
+        41,
+        26
+      ]
+    },
+    {
+      "kind": "two",
+      "weight": 20,
+      "left": [
+        108
+      ],
+      "right": [
+        42,
+        24
+      ]
+    },
+    {
+      "kind": "two",
+      "weight": 8,
+      "left": [
+        108
+      ],
+      "right": [
+        43,
+        22
+      ]
+    },
+    {
+      "kind": "two",
+      "weight": 8,
+      "left": [
+        108
+      ],
+      "right": [
+        44,
+        20
+      ]
+    },
+    {
+      "kind": "two",
+      "weight": 8,
+      "left": [
+        108
+      ],
+      "right": [
+        45,
+        18
+      ]
+    }
+  ]
+}

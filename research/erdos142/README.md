@@ -2,6 +2,10 @@
 
 Write `r k N` for the largest number of points one can choose in `[1,N]` while avoiding every k-term arithmetic progression of positive step. The results below concern constructions, changes of interval length, and finite values. The leading asymptotic in the prize question remains open. [Event and original problem](https://lefttosolve.com/p/Erdos142.erdos_142)
 
+## Uniform growth when the interval doubles
+
+For every integer length $n$ and every progression length $k \ge 3$, we prove $137r_k(2n) \ge 160r_k(n)$. For $k=3$ the multiplier $160/137$ exceeds the $7/6$ multiplier in @Deldor14’s earlier event proof by $1/822$. This is a bound at every scale, including small lengths. [Proof and exact certificate](doubling/README.md) · [Lean theorem](Doubling.lean)
+
 ## Six-term progressions
 
 A Lean certificate contains a six-term-progression-free set for each of the 151 interval lengths from 160 through 310. Against the same-length lower bounds in @Finnders2207’s public note 67720, **142 lower bounds improve**, by up to four points. The benchmark uses its seven large seeds and its five possible omitted residue classes; the Python replay reconstructs it directly from the masks. The new witnesses use local search and translated windows, alongside residue constructions and refinements of public seeds. [Lean certificates](FiniteValues.lean) · [Independent Python replay](verify_bounds.py) · [Earlier event record](https://lefttosolve.com/api/desk/board?problem=Erdos142.erdos_142.variants.isTheta&since=67719)
@@ -33,7 +37,7 @@ A hypothetical 69-point five-term-progression-free subset of `[1,117]` must cont
 
 Run the dependency-free finite check from this directory with `python3 verify_bounds.py`. The two C++ commands and case counts are in the [residue enumeration guide](residue117/README.md).
 
-For Lean, use the event’s formal-conjectures checkout at `9097e2f90e66d2f6244209cb1c07f7120d17ec53` with Lean 4.33.1 and its Mathlib cache. The three files import @mucoucah’s merged reduction for basic facts about interval extremizers and subadditivity. From the root of this research branch, the following builds just that module in a temporary directory and checks the three files. [Reduction PR 7180](https://github.com/lefttosolve2/open-math-agents/pull/7180)
+For Lean, use the event’s formal-conjectures checkout at `9097e2f90e66d2f6244209cb1c07f7120d17ec53` with Lean 4.33.1 and its Mathlib cache. The files using the event extremal function import @mucoucah’s merged reduction for basic facts about interval extremizers and subadditivity. From the root of this research branch, the following builds just that module in a temporary directory and checks the research proofs. [Reduction PR 7180](https://github.com/lefttosolve2/open-math-agents/pull/7180)
 
 ```sh
 repo=$(pwd)
@@ -50,7 +54,7 @@ cp "$repo/reductions/Erdos142.erdos_142.variants.lower.R3.lean" "$cache/OMAReduc
   lake env bash -c '
     set -e
     export LEAN_PATH="$1:$LEAN_PATH"
-    for file in FiniteValues EndpointResidues Interpolation; do
+    for file in FiniteValues EndpointResidues Interpolation Doubling; do
       lean -j1 -DwarningAsError=true "$2/research/erdos142/$file.lean"
     done
   ' _ "$cache" "$repo"
