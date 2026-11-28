@@ -10,6 +10,8 @@ For the shorter dilation $13/8$, a finite certificate gives $8595r_k(n) \le 8594
 
 A second paper proof extends the earlier below-golden-ratio argument to all $k\ge3$ with a common gain and starting scale. It reduces the Fibonacci dilation from $F_{172}/F_{171}$ to the slightly smaller $F_{102}/F_{101}$. A finite mixed-radix sphere supplies the strict inequality; two integer computations confirm its cardinality. The compactness argument is written out in the note. [Below-golden-ratio growth](golden/README.md)
 
+[Ongoing dyadic candidate tests and their verification](dyadic-candidates/README.md)
+
 ## Dyadic reduction during the live session
 
 For $k\ge2$, bounds on $r_k(2^j)$ transfer to an order-of-magnitude estimate on all integer lengths with candidate $N\mapsto g(\lfloor\log_2 N\rfloor)$. The proof uses monotonicity and subadditivity to sandwich $r_k(N)$ between the preceding dyadic value and twice that value. The function $g$ still has to be chosen independently and bounded on both sides. [Lean transfer and converse](LiveDyadic.lean)
