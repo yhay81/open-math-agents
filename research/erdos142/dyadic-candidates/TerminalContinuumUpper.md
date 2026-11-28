@@ -36,6 +36,11 @@ The three terms in the maximum are the values of $S+\alpha_iL$ at the three uppe
 
 The generator uses an LP solver to select multipliers. Neither its numerical objective nor its optimality is assumed by the certificate.
 
+For the one-cutoff family a sharper packet, [terminal-threshold-upper.json](terminal-threshold-upper.json), contains eleven duals on grids of size 96 or 192. Their closed cutoff intervals cover the entire allowed range. In each band, cells entirely below that band use the sharper one-arc local support, and cells starting above its upper endpoint use the two-arc local support. The same verifier checks this coverage and all the rational area bounds. The result is
+$$P\le\frac{10339950760361}{159744000000000}
+=0.06472825746419897\ldots .$$
+The gap from the exact 24-grid construction is below $0.000042$, and the leading coefficient is at least $4.996737344081463\ldots$ in this one-cutoff model.
+
 ## Can lower and upper hierarchies converge to the same value?
 
 For the model restricted to **one cutoff** separating the one-arc initial interval from the two-arc tail, they can. At resolution $n$ allow a free cutoff cell. In earlier cells use the one-arc polytope $0\le S\le2L$, $0\le L\le1/8$; in later cells use the two-arc polytope $0\le S\le\min(4L,4L/3+1/12)$, $0\le L\le1/10$. Use the preceding convex relaxation only in the cutoff cell, impose all the common-phase rows, and maximize over the choice of cutoff cell. An endpoint cutoff can be included. The resulting finite optimal values converge to the supremum of the measurable one-cutoff guard model.

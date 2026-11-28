@@ -6,8 +6,7 @@ from pathlib import Path
 from math import log2
 
 
-def verify(path):
-    data=json.loads(path.read_text())
+def verify_one(data,verbose=True):
     n,scale=data['n'],data['scale']
     assert type(n) is int and n>0 and n%3==0 and type(scale) is int and scale>0
     lo,hi=-n//3,n
@@ -49,8 +48,26 @@ def verify(path):
     upper=F(1,16)+F(3,52)*J
     lower=F(5744171,88800000)
     exponent=3*(2*log2(1.5)*log2(1/upper))**(1/3)
-    print(n,band,len(data['dual']),'rows, upper area',upper,float(upper),
-          'gap',float(upper-lower),'coefficient floor',exponent)
+    if verbose:
+        print(n,band,len(data['dual']),'rows, upper area',upper,float(upper),
+              'gap',float(upper-lower),'coefficient floor',exponent)
+    return upper
+
+
+def verify(path):
+    data=json.loads(path.read_text())
+    if data.get('kind')!='threshold-cover':
+        return verify_one(data)
+    reached=F(0)
+    upper=F(0)
+    for item in data['certificates']:
+        left,right=(F(t,item['n']) for t in item['band'])
+        assert left<=reached<=right
+        reached=right
+        upper=max(upper,verify_one(item,False))
+    assert reached==F(4,3)
+    print(len(data['certificates']),'bands cover all cutoffs; upper area',upper,float(upper),
+          'gap',float(upper-F(5744171,88800000)),'coefficient floor',3*(2*log2(1.5)*log2(1/upper))**(1/3))
     return upper
 
 
