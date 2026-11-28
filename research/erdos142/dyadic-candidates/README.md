@@ -39,3 +39,7 @@ The Lean modules in this directory can be checked separately with the pinned env
 **Growing progression length.** The classical prime-radix construction gives matching orders for the extremal number at $N=2^j$, $k\sim cj/\log_2 j$, and leading constant one if $k\log k/j\to\infty$. A single infinite set of density $e^{-1/c}$ can have longest progression asymptotic to $c\log N/\log\log N$. [Derivation](GrowingRadix.md)
 
 **Kernel-checked bounds for pairs.** For all sufficiently large $N$ and all $k\ge5$, the worst count among shifts up to half the interval admits lower and upper bounds $r_k(N)^2/(1{,}024{,}000{,}000N)$ and $r_k(N)^2/N$. [Self-contained Lean proof](QuadraticPopularDifferences.lean)
+
+[Uniform pattern counts on all sufficiently long starting intervals and dyadic-step progressions](LocalPatterns.md) · [Exact cyclic prime-square extremal number](CyclicPrimeSquare.md) · [Exponent measured by the open crossing inequality](H2CriticalExponent.md) · [Filtered triple-incidence estimate](H2FilteredTripleIncidence.md)
+
+[Sharp fourth-grid area of a two-dimensional curvature construction](FourSquareGrid.md) · [Adaptive three-free extraction by residue classes](H2ResidueTree.md)
