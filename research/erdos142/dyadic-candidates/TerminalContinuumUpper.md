@@ -13,6 +13,8 @@ $$
 $$
 The exact rational feasible profile $P=5744171/88800000$ reaches $0.06468661036036036\ldots$. In particular the gap is below $0.000065$ in absolute area, about one thousandth of the feasible area. The corresponding leading coefficient for a construction in this model is at least $4.996520359558164\ldots$, compared with the currently attained $4.997128904369332\ldots$. This bounds the area of profiles satisfying the displayed guards. A different height obstruction or a different valid choice of lifts can produce different feasible inequalities.
 
+The pointwise polygon used below also covers two arbitrary asymmetric arcs around these centers with the same designated lifts. If all physical displacements at a height have magnitude at most $L$, their common span is at most $2L$. The [sharp angular capacity theorem](FixedProjectionAngularOptimum.md) gives $S\le\min(4L,4L/3+1/12)$ even for this larger local class. Thus the arbitrary-switch certificate above applies when the two displayed height guards are retained. The one-cutoff packet below uses the additional cap $L\le1/10$ in its two-arc region and concerns the original width modes.
+
 ## Common grid phases for measurable widths
 
 Both angular modes satisfy the convex local relaxation $0\le L\le1/8$ and
