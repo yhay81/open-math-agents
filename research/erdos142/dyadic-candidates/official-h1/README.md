@@ -1,0 +1,7 @@
+# Uniform short shifts in a four-term-progression-free set
+
+For every ε>0 there is c>0 such that for every positive n one can choose a four-term-progression-free A⊂[1,n] with the following property. For every 1≤d≤max(1,⌊n/10⁶⌋), some spacing 1≤s≤4 has at least c n (r₄(n)/n)^(2+ε)−1 starting points x for which both x,x+s,x+2s and their translates by d belong to A.
+
+The single file proves the literal first child of the proposed reduction in PR 43300. Its final declaration is OMA.solution. The verified file is 122,995 bytes and its SHA-256 is 62b046f1647c6cca2b752e35d1085dea5a0023a4f6d51315c5f503bbcc236659. The event's lint classified it as a proof of the open step with zero errors. The Lean 4.33.1 compiler checked the full file with warnings treated as errors; the only axioms reported by the kernel were propext, Classical.choice and Quot.sound. The checked import is the parent reduction at commit a3127c5de53166efe52cd4a4783f7ad5d112fe7a. The parent PR has passed GitHub CI and was awaiting merge when this proof was recorded. Its independent second child is the open upper estimate.
+
+[Proof file](Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R3.H1.R2.H1.lean) · [Parent declaration and implication](https://github.com/yhay81/open-math-agents/blob/a3127c5de53166efe52cd4a4783f7ad5d112fe7a/reductions/Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R3.H1.R2.lean) · [Parent PR](https://github.com/lefttosolve2/open-math-agents/pull/43300) · [Mathematical argument](../UniformSelfShifts.md)

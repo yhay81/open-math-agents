@@ -26,4 +26,6 @@ On an edge the number Y of v-pairs is the intersection of one uniformly random a
 
 Finally L²/H≥cη α^(2η) and s/p≥α/16, giving the claimed order Mα^(2+ε). The finite geometric packing then yields the literal six-site H1 for k=4, including small n as in the earlier bridge. [Kernel-checked interval packing](Palette29Bridge.md)
 
+The complete k=4 construction and transfer are verified in one Lean file against the exact H1 declaration. [Proof and audit details](official-h1/README.md)
+
 The ordinary-pair upper bound for the interval problem is C Nα² by averaging all short differences. The new argument proves the matching limiting exponent two simultaneously for every fixed k≥3, without invoking the 2026 general upper-bound manuscript. The exponent refers to the pair count as a function of the actual extremal density.
