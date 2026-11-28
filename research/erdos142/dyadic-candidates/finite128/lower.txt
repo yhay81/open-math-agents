@@ -1,0 +1,6 @@
+n=120 count=68 tested=1740 mask=7836bd81c52156e73cab73de45bdef
+n=122 count=70 tested=1800 mask=37836bd81c52156e73cab73de45bdef
+n=123 count=71 tested=1830 mask=77836bd81c52156e73cab73de45bdef
+n=124 count=72 tested=1860 mask=f7836bd81c52156e73cab73de45bdef
+n=125 count=72 tested=1891 mask=f7836bd81c52156e73cab73de45bdef
+n=126 count=73 tested=1922 mask=2f7836bd81c52156e73cab73de45bdef

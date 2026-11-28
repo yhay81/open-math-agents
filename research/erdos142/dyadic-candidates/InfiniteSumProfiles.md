@@ -36,3 +36,11 @@ For these a, the count Y of selected pairs has mean μ≥cXα(X)². Distinct sit
 If y≥m/2 is in an eligible interval of a lane then its scale is comparable to m up to fixed H-dependent factors. Hence its inclusion probability is at most C_H α(m), by interval partition and monotonicity. Deterministically E∩[0,m] and F∩[0,m] each contain at most rₖ(m+1)≤2rₖ(m) sites. Splitting each pair according to which endpoint is at least m/2 and using independence between E and F yields E[R(m)]≤C_H mα(m)².
 
 Group the summands by the low residue of x; that of y is then fixed. Within a single group, distinct quotient coordinates on each side have independent or negatively correlated inclusion indicators. This follows from the two-point affine calculation inside one interval and the independence of different intervals. Coordinate values outside the permitted bands have indicator zero. The E and F sides are independent. Thus the variance within each group is at most its mean. Cauchy–Schwarz gives Var R(m)≤H E[R(m)] even if different residue groups use the same random images. Chebyshev bounds the probability that R(m)>2C_H mα(m)² by O_H(1/(mα(m)²)). At m=2ʲ these probabilities are summable. Another application of Borel–Cantelli proves the upper bound on the very same realization.
+
+## All integer targets with two fixed pairs
+
+Two independent realizations (E₁,F₁),(E₂,F₂) give the following uniform strengthening, with Rᵢ their respective representation counts:
+
+    c mα(m)² ≤ min(R₁(m),R₂(m)) ≤ C mα(m)²    for every sufficiently large integer m.
+
+Each realization almost surely already has the lower bound at all large m. For a given m, independence squares the O(1/(mα(m)²)) bound for exceeding the upper threshold. These squared probabilities are summable over **all** m. Thus two fixed pairs suffice for constant-factor bounds simultaneously at every integer. The single-pair upper argument also works on any prescribed sequence mⱼ≥j^(1+δ) for some δ>0.

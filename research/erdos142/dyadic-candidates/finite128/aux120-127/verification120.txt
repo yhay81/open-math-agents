@@ -1,0 +1,15 @@
+0:3 0 group=0 primary=12795486 unresolved=0
+1:3 0 group=1 primary=43807243 unresolved=0
+0:1 0 group=2 primary=13067835 unresolved=0
+1:2 1 group=3 primary=12882373 unresolved=0
+1:1 0 group=4 primary=45910179 unresolved=0
+1:3 1 group=4 primary=45910179 unresolved=0
+0:0 0 group=5 primary=49394854 unresolved=0
+0:2 0 group=5 primary=49394854 unresolved=0
+0:4 0 group=6 primary=41737285 unresolved=0
+0:2 1 group=7 primary=46771494 unresolved=0
+2:2 0 group=7 primary=46771494 unresolved=0
+0:4 1 group=8 primary=44374558 unresolved=0
+0:1 1 group=9 primary=25168629 unresolved=0
+0:3 1 group=9 primary=25168629 unresolved=0
+1:2 0 group=9 primary=25168629 unresolved=0
