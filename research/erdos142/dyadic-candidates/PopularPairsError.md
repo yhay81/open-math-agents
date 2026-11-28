@@ -21,3 +21,12 @@ For a shift (e,v) with e≠0 take a matching of at least ρ/3 label pairs. The c
 For the k-dependent refinement, first run this second construction at scale Z with the **fixed** base-37 alphabet and enough levels to have 2ᵗ≥C log Z; it needs no previously constructed large alphabet at that stage. The modulus H₀=37ᵗ is polynomial in log Z. The result is a cyclic k-term-free set at modulus b comparable to Z, with minimum pair multiplicity at least cb αₖ(Z)²/(log Z)^C. The classical Rankin-type lower bound αₖ(Z)≥exp(−Cₖ(log Z)^(1/⌈log₂ k⌉)) absorbs the logarithmic loss. Use this cyclic k-term-free alphabet for T at Z=(log X)². It has minimum multiplicity ρ≥H exp(−Cₖ(loglog X)^(1/⌈log₂ k⌉))≫log X, giving the asserted sharper error. This last alphabet only needs to be k-term-free and need not be three-term-free. The initial alphabet and the two-lane fiber argument still work for any k≥3. [O’Bryant, Proposition 1](https://arxiv.org/abs/0811.3057)
 
 For offsets outside the multiples of a fixed prime, two independent affine copies suffice to attain a constant times Nα² in the six-site statistic, with no logarithmic factor. [Construction and residue range](OffMultiples.md)
+
+
+## A weaker numerical input suffices for the crossing comparison
+
+Suppose the upper estimate H2 of [reduction 43300](https://github.com/lefttosolve2/open-math-agents/pull/43300) is available. At a first three-term density crossing put y=r₃(n)/n. For each η>0 the unconditional cyclic construction gives a short-shift lower bound cη n α₄(n)^(2+η)/(log n)^η, using the more elementary first construction. The sparse rich-triple case is already covered by averaging in the reduction, so H2 supplies an upper bound D n y^(1+δ) at a single tested shift. Even the weaker known three-term estimate y≤C/(log n)² gives (log n)^η≤C^(η/2)y^(−η/2). Combining the two inequalities yields
+
+    α₄(n) ≤ Cη′ y^((1+δ−η/2)/(2+η)).
+
+The exponent is greater than one half for 0<η<δ. Thus the separate four-term polylogarithmic estimate used in the standalone H1 proof is unnecessary for the conditional implication **H2 implies the parent crossing comparison**. The three-term input has already been formalized in this event's repository. [Existing three-term input](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/Erdos142.erdos_142.variants.lower.R1.H1.lean) · [Finite cyclic construction](CyclicFiberStep.md)

@@ -160,5 +160,68 @@ theorem weak_intersections (T S : Finset F) :
       gcongr
       exact indicator_energy S
 
+/-- The selected fiber is empty at zero slope and is an invertible affine
+preimage at every other slope. -/
+noncomputable def active (S : Finset F) (u : F × F) (x : F) : ℝ := by
+  classical
+  exact if u.1=0 then 0 else indicator S (ev u x)
+
+omit [Field F] [Fintype F] in
+theorem indicator_sq (S : Finset F) (x : F) : indicator S x ^ 2 = indicator S x := by
+  classical
+  by_cases h : x∈S <;> simp [indicator,h]
+
+theorem sum_active (S : Finset F) (x : F) :
+    ∑ u : F × F, active S u x = ((Fintype.card F : ℝ)-1)*S.card := by
+  classical
+  have split (u : F × F) : active S u x =
+      indicator S (ev u x) - (if u.1=0 then indicator S u.2 else 0) := by
+    by_cases h : u.1=0 <;> simp [active,h,ev]
+  simp only [split,sum_sub_distrib,sum_one,sum_indicator]
+  simp [Fintype.sum_prod_type,sub_mul,sum_indicator]
+
+theorem sum_active_two (S : Finset F) {x y : F} (hne : x≠y) :
+    ∑ u : F × F, active S u x * active S u y = (S.card : ℝ)^2 - S.card := by
+  classical
+  have split (u : F × F) :
+      active S u x * active S u y = indicator S (ev u x) * indicator S (ev u y) -
+        (if u.1=0 then indicator S u.2 else 0) := by
+    by_cases h : u.1=0
+    · simp [active,h,ev,← sq,indicator_sq]
+    · simp [active,h]
+  simp only [split,sum_sub_distrib,sum_two hne,sum_indicator]
+  simp [Fintype.sum_prod_type,sum_indicator,pow_two]
+
+theorem sum_self_shift (S : Finset F) {v : F} (hv : v≠0) :
+    ∑ u : F × F, ∑ x : F, active S u x * active S u (x+v) =
+      (Fintype.card F : ℝ) * ((S.card : ℝ)^2-S.card) := by
+  classical
+  rw [sum_comm]
+  have h (x : F) : x ≠ x+v := by simpa using hv
+  simp [sum_active_two S (h _),mul_sub]
+
+theorem sum_zero_shift (S : Finset F) :
+    ∑ u : F × F, ∑ x : F, active S u x * active S u x =
+      (Fintype.card F : ℝ) * (((Fintype.card F : ℝ)-1)*S.card) := by
+  classical
+  have idemp (u : F × F) (x : F) : active S u x*active S u x=active S u x := by
+    by_cases hu : u.1=0 <;> simp [active,hu,←sq,indicator_sq]
+  rw [sum_comm]
+  simp [idemp,sum_active]
+
+theorem sum_independent_shift (S : Finset F) (v : F) :
+    ∑ uv : (F × F) × (F × F), ∑ x : F, active S uv.1 x * active S uv.2 (x+v) =
+      (Fintype.card F : ℝ) * (((Fintype.card F : ℝ)-1)*S.card)^2 := by
+  classical
+  rw [sum_comm]
+  have inner (x : F) : (∑ uv : (F × F) × (F × F), active S uv.1 x * active S uv.2 (x+v)) =
+      ((Fintype.card F - 1 : ℝ) * S.card)^2 := by
+    rw [Fintype.sum_prod_type]
+    simp only [←mul_sum, ←sum_mul, sum_active, pow_two]
+  simp [inner]
+
 end Erdos142AffineSampling
 #print axioms Erdos142AffineSampling.weak_intersections
+#print axioms Erdos142AffineSampling.sum_self_shift
+#print axioms Erdos142AffineSampling.sum_zero_shift
+#print axioms Erdos142AffineSampling.sum_independent_shift

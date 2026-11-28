@@ -1,0 +1,3 @@
+single: upper=619490838, doubled slice correction=317791699656888, uniform deductions=[0, 871, 873, 873], rejection margin=274937470638
+finite: upper=619490822, doubled slice correction=133697728283560, uniform deductions=[0, 875, 877, 877], rejection margin=317592591050
+full: upper=619490822, doubled slice correction=108147248112960, uniform deductions=[0, 875, 877, 877], rejection margin=456355107436
