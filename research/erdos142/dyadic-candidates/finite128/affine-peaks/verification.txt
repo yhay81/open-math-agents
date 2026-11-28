@@ -1,0 +1,10 @@
+D 18451 a 10644 B(r) 143178 support slope 17574/7 valid from n 1073741824
+uniform deductions [116864, 117141, 117142, 117142, 117142, 117142]
+upper = floor(( 1485433531800 * n + 56588787711152080 ) / 2575030147704 )
+slope 20631021275/35764307607 intercept 7073598463894010/321878768463
+2^30 affine 619421368 individual 619421368 difference from repeating the previous 2^30 bound 0
+2^31 affine 1238820761 individual 1238820753 difference from repeating the previous 2^30 bound 21983
+2^32 affine 2477619547 individual 2477619534 difference from repeating the previous 2^30 bound 65938
+2^36 affine 39641583113 individual 39641583097 difference from repeating the previous 2^30 bound 1384455
+2^40 affine 634265000177 individual 634265000161 difference from repeating the previous 2^30 bound 22480671
+2^50 affine 649487337700625 individual 649487337700609 difference from repeating the previous 2^30 bound 23042671359
