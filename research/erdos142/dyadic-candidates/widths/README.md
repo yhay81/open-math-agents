@@ -17,3 +17,5 @@ All 129 coarse cutoffs are covered. Sparse finer cutoffs use direct duals or inh
 The optimal explicit polygon for the stated parametrized construction also has a full-measure sumset. For its canonical erosion, filling all available holes loses area at first order. Two geometry implementations agree exactly. [Sumset and hole estimates](signed-sumset-coverage.md) · [Second computation from three convex pentagons](SumsetErosionAudit.md)
 
 The optimal cutoff is unique, and the widths admit a family of maximizers. Their lower upper-band strip is common up to translation. The estimate on the mean logarithm of the shell determinant in that strip gives an upper budget attained by the previously posted plateau construction. [Classification and stability of the maximizers](six-width-optimal-face.md) · [Shell determinant estimate and its assumptions](optimal-face-angular-budget.md)
+
+The full optimal family also resists enlarging the angular domain while retaining all but a vanishing area of the old block, under the indicated height and fiberwise convex-potential hypotheses. [Uniform inclusion result and exact polygon replay](three-block-inclusion-rigidity.md).
