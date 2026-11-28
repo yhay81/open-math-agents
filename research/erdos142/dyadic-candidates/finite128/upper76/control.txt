@@ -1,0 +1,2 @@
+Verified 36 primary and 37 complementary points in parity 0.
+Verified 37 primary and 36 complementary points in parity 1.

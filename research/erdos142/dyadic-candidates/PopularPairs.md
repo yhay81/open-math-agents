@@ -8,6 +8,8 @@ In particular log(N/Fₖ(N))/log(1/αₖ(N)) tends to **2**, also on powers of t
 
 For k=4 the same exponent holds for a statistic requiring **two disjoint parallel triples**, and even when restricting the maximizing sets to those of size at least r₄(N)/2. For each 1≤d≤10⁻⁶N choose a step s≤4 and count disjoint six-point sets {x,x+s,x+2s,x+d,x+d+s,x+d+2s}. Maximize this count for each d, then take its minimum over d and its maximum over the four-free sets. The ratio of logarithms for this statistic also tends to 2. The cap s=4 is optimal at d=3. [Residue templates and packing](EveryShift.md)
 
+A second construction bounds the multiplicative loss relative to the averaging upper bound by exp(O(√loglog N)), simultaneously for every shift. [Explicit error and two-period construction](PopularPairsError.md)
+
 ## Cyclic digit labels
 
 The ten residues B={0,1,3,7,17,24,25,28,29,35} in Z/37 have no nonconstant three-term progression, and every difference is represented by at least two ordered pairs of elements. Both claims use only the 37 possible differences. The set {0,1,2,4} modulo 7 also has two representations at each nonzero difference and is four-term-free. [Finite checks](check_popular_pairs.py)

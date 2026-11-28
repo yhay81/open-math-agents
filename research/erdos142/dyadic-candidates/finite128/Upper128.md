@@ -1,5 +1,7 @@
 # A finite upper bound for five-term-progression-free subsets of [1,128]
 
+A subsequent [complete 77-point exclusion](upper76/README.md) improves the upper bound to 76.
+
 Every subset of `{1,…,128}` containing 78 points contains a five-term arithmetic progression of positive common difference. Thus **r₅(128) ≤ 77**. The preceding upper bound 78 follows by partitioning [1,128] into intervals of lengths 13 and 115. The sole external numerical premise after running the included small-rank verifier is the published bound r₅(115)≤67. Only hull lengths up to 51 occur. An independent checker proves every small upper bound used, including r₅(13)≤11. [OEIS A003004](https://oeis.org/A003004) · [Numerical data](https://oeis.org/A003004/b003004.txt)
 
 ## Endpoint reduction
