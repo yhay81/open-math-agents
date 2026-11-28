@@ -33,6 +33,10 @@ A hypothetical 69-point five-term-progression-free subset of `[1,117]` must cont
 * For `k ≥ 3` the product of two extremizers of lengths `m,h ≥ 1` fits in an interval of length `(2h−1)(m−1)+h`. The witness printed after (2.2) in Fox–Pohoata v2 gives the three-term progression 3,4,5 when both input sets are {1,2}. The adjusted spacing proves the product inequality. An earlier event proof uses the larger interval `(2h+1)m+h`. [Lean proof and counterexample](Interpolation.lean) · [Fox–Pohoata, §2](https://arxiv.org/pdf/1908.09905#page=5) · [Earlier event product bound](https://github.com/eilamc14/open-math-agents/blob/f82d3ac5d3ba6ac7261bfaa7078d4e2ae81f3e8a/research/erdos142/BlockProduct.lean)
 * If that product fits at scale `N`, for every base point `x` and every `ε > 0`, the increment `r k (x+h) − r k x` multiplied by `m^(1−ε)` is at most `exp(4/ε) * r k N`. This follows from Mathlib’s Behrend bound. For `k=3`, arbitrarily large unit increments violate a bound of the form `C*r 3 n/n` on the increment at `n`, by Roth’s theorem. For three-term progressions @Deldor14 previously gave a packing estimate for increments at arbitrary base points. An independently established asymptotic `r k (j²) ~ f(j)` also gives `r k N ~ f(⌊√N⌋)`. [Lean proofs](Interpolation.lean) · [Earlier three-term increment estimate](https://github.com/Deldor14/open-math-agents/blob/89efc98c34189fc5b3916e52a2ed52d313c44744/research/erdos142-hinge/RothGrowth.md) · [Earlier sublinear stability result](https://github.com/eilamc14/open-math-agents/blob/f82d3ac5d3ba6ac7261bfaa7078d4e2ae81f3e8a/research/erdos142/ScaleStability.lean)
 
+## Which masks block all three-term progressions with odd step?
+
+On an interval we determine the exact maximum size for every length. For example, among $4m+3$ consecutive sites the maximum is $2m+2$. In a periodic set of even period $L$, at most $L/2$ sites may be selected. All maximizers come from translates of three patterns, of periods 2, 4 and 8. This describes what can be achieved by first blocking odd steps and then treating even steps inside each parity class. The interval formula has a Lean proof. The periodic classification has a written proof and an independent exhaustive check through period 32. [Proofs and templates](odd-masks/README.md) · [Lean interval formula](OddMasks.lean)
+
 ## Replay
 
 Run the dependency-free finite check from this directory with `python3 verify_bounds.py`. The two C++ commands and case counts are in the [residue enumeration guide](residue117/README.md).
@@ -54,7 +58,7 @@ cp "$repo/reductions/Erdos142.erdos_142.variants.lower.R3.lean" "$cache/OMAReduc
   lake env bash -c '
     set -e
     export LEAN_PATH="$1:$LEAN_PATH"
-    for file in FiniteValues EndpointResidues Interpolation Doubling; do
+    for file in FiniteValues EndpointResidues Interpolation Doubling OddMasks; do
       lean -j1 -DwarningAsError=true "$2/research/erdos142/$file.lean"
     done
   ' _ "$cache" "$repo"
