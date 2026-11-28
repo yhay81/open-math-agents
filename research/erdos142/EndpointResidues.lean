@@ -192,4 +192,89 @@ theorem prime_square_endpoints {k p m : ℕ} (hp : p.Prime) (hpk : p < k) (hm : 
       show T.card = S.card + 1 from card_insert_of_notMem h0, hc]
   simpa only [hcard] using card_le_r hu hfree
 
+
+/-- If the progression has time to make `q` visits to the zero residue,
+that fiber may carry an entire `q`-progression-free extremizer. -/
+theorem mixed_prime_fibers {k p q n : ℕ} (hp : p.Prime) (hq : 1 < q)
+    (hfit : p * q ≤ k) (hn : 0 < n) :
+    (p - 1) * r k n + r q n ≤ r k (p * n) := by
+  classical
+  have hpq : p < p*q := by simpa only [mul_one] using Nat.mul_lt_mul_of_pos_left hq hp.pos
+  have hpk : p < k := lt_of_lt_of_le hpq hfit
+  have hk : 1 < k := lt_trans hp.one_lt hpk
+  have hqk : q ≤ k := by
+    have h := Nat.mul_le_mul_right q hp.one_le
+    simp only [one_mul] at h
+    exact le_trans h hfit
+  obtain ⟨S, hs, hf, hc, hend⟩ := endpoint_construction hp hpk hn
+  obtain ⟨A, ha, hfree, hcard⟩ := exists_maximizer hq n
+  let B := S.erase (p*n)
+  let C := A.image (fun x => p*x)
+  let T := B ∪ C
+  have nonzero {z : ℕ} (hz : z ∈ B) : ¬p ∣ z := by
+    exact fun hzdiv => (mem_erase.mp hz).1 (hend z (mem_erase.mp hz).2 hzdiv)
+  have divisible {z : ℕ} (hz : z ∈ C) : p ∣ z := by
+    obtain ⟨v, -, rfl⟩ := mem_image.mp hz
+    exact dvd_mul_right p v
+  have div_fiber {z : ℕ} (hz : z ∈ T) (hdiv : p ∣ z) : z / p ∈ A := by
+    rcases mem_union.mp hz with hb | hC
+    · exact (nonzero hb hdiv).elim
+    obtain ⟨v, hv, rfl⟩ := mem_image.mp hC
+    simpa [Nat.mul_div_cancel_left _ hp.pos] using hv
+  have bounds : T ⊆ Icc 1 (p*n) := by
+    intro z hz
+    rcases mem_union.mp hz with hb | hC
+    · exact hs (mem_erase.mp hb).2
+    obtain ⟨v, hv, rfl⟩ := mem_image.mp hC
+    obtain ⟨hlo,hhi⟩ := mem_Icc.mp (ha hv)
+    exact mem_Icc.mpr ⟨Nat.mul_pos hp.pos hlo, Nat.mul_le_mul_left p hhi⟩
+  have good : (T : Set ℕ).IsAPOfLengthFree k := by
+    apply (apFree_iff hk).mpr
+    rintro ⟨a,d,hd,hall⟩
+    by_cases hdiv : p ∣ d
+    · obtain ⟨e,rfl⟩ := hdiv
+      by_cases hstart : p ∣ a
+      · obtain ⟨b,rfl⟩ := hstart
+        apply (apFree_iff hq).mp hfree
+        refine ⟨b,e,Nat.pos_of_mul_pos_left hd,fun i hi => ?_⟩
+        have hz : p*(b+i*e) ∈ T := by
+          rw [show p*(b+i*e) = p*b + i*(p*e) by ring]
+          exact hall i (lt_of_lt_of_le hi hqk)
+        simpa only [Finset.mem_coe, Nat.mul_div_cancel_left _ hp.pos] using div_fiber hz (dvd_mul_right p _)
+      · apply (apFree_iff hk).mp hf
+        refine ⟨a,p*e,hd,fun i hi => ?_⟩
+        rcases mem_union.mp (hall i hi) with hb | hC
+        · exact (mem_erase.mp hb).2
+        have hz := divisible hC
+        have hlast : p ∣ i*(p*e) := by use i*e; ring
+        exact (hstart ((Nat.dvd_add_left hlast).mp hz)).elim
+    · obtain ⟨i, hi, hz⟩ := residue_hit hp hdiv (a := a)
+      obtain ⟨b, hb⟩ := hz
+      apply (apFree_iff hq).mp hfree
+      refine ⟨b,d,hd,fun t ht => ?_⟩
+      have htbound := Nat.mul_le_mul_right p (Nat.succ_le_of_lt ht)
+      have hindex : i + t*p < k := by
+        rw [Nat.succ_mul] at htbound
+        rw [Nat.mul_comm p q] at hfit
+        omega
+      have he : a+(i+t*p)*d = p*(b+t*d) := by
+        calc
+          a+(i+t*p)*d = (a+i*d)+p*(t*d) := by ring
+          _ = p*(b+t*d) := by rw [hb]; ring
+      have hm := hall (i+t*p) hindex
+      rw [he] at hm
+      simpa only [Finset.mem_coe, Nat.mul_div_cancel_left _ hp.pos] using div_fiber hm (dvd_mul_right p _)
+  have cardC : C.card = r q n := by
+    have hinj : Function.Injective (fun x : ℕ ↦ p*x) :=
+      fun _ _ h => Nat.eq_of_mul_eq_mul_left hp.pos h
+    rw [show C.card = A.card from card_image_of_injective _ hinj, ← hcard]
+  have disjoint : Disjoint B C := disjoint_left.mpr fun _ hb hC => nonzero hb (divisible hC)
+  have hB : S.card ≤ B.card + 1 := by
+    by_cases h : p*n ∈ S
+    · rw [show B.card + 1 = S.card from card_erase_add_one h]
+    · simp [B, erase_eq_of_notMem h]
+  have hT : T.card = B.card + C.card := card_union_of_disjoint disjoint
+  have hbound := card_le_r bounds good
+  omega
+
 end Erdos142Endpoint

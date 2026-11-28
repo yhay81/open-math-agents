@@ -1,0 +1,2 @@
+95 distinct points, both endpoints, 0 six-term progressions
+Residue counts for 0, 1, 2, 3, 4 modulo 5: [23, 4, 23, 22, 23]

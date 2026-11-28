@@ -1,0 +1,4 @@
+residue0=1 tuples=519405312 exact_tests=0
+residue0=0 tuples=557438520 exact_tests=1
+residue0=3 tuples=7519479552 exact_tests=0
+All branches excluded for minimum residue size <= 6
