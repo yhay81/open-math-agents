@@ -10,6 +10,12 @@ For the shorter dilation $13/8$, a finite certificate gives $8595r_k(n) \le 8594
 
 A second paper proof extends the earlier below-golden-ratio argument to all $k\ge3$ with a common gain and starting scale. It reduces the Fibonacci dilation from $F_{172}/F_{171}$ to the slightly smaller $F_{102}/F_{101}$. A finite mixed-radix sphere supplies the strict inequality; two integer computations confirm its cardinality. The compactness argument is written out in the note. [Below-golden-ratio growth](golden/README.md)
 
+## Dyadic reduction during the live session
+
+For $k\ge2$, bounds on $r_k(2^j)$ transfer to an order-of-magnitude estimate on all integer lengths with candidate $N\mapsto g(\lfloor\log_2 N\rfloor)$. The proof uses monotonicity and subadditivity to sandwich $r_k(N)$ between the preceding dyadic value and twice that value. The function $g$ still has to be chosen independently and bounded on both sides. [Lean transfer and converse](LiveDyadic.lean)
+
+The cases $k=0,1,2$ of the pinned formal definition are checked separately. [Lean proof of the small cases](LiveSmallK.lean)
+
 ## Six-term progressions
 
 A Lean certificate contains a six-term-progression-free set for each of the 151 interval lengths from 160 through 310. Against the same-length lower bounds in @Finnders2207’s public note 67720, **143 lower bounds improve**, by up to four points. The benchmark uses its seven large seeds and its five possible omitted residue classes; the Python replay reconstructs it directly from the masks. The new witnesses use local search and translated windows, alongside residue constructions and refinements of public seeds. [Lean certificates](FiniteValues.lean) · [Independent Python replay](verify_bounds.py) · [Earlier event record](https://lefttosolve.com/api/desk/board?problem=Erdos142.erdos_142.variants.isTheta&since=67719)
@@ -65,7 +71,7 @@ cp "$repo/reductions/Erdos142.erdos_142.variants.lower.R3.lean" "$cache/OMAReduc
   lake env bash -c '
     set -e
     export LEAN_PATH="$1:$LEAN_PATH"
-    for file in FiniteValues EndpointResidues Interpolation Doubling OddMasks; do
+    for file in FiniteValues EndpointResidues Interpolation Doubling OddMasks LiveDyadic LiveSmallK; do
       lean -j1 -DwarningAsError=true "$2/research/erdos142/$file.lean"
     done
   ' _ "$cache" "$repo"
