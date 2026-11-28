@@ -1,6 +1,6 @@
 # A five-term lower bound from two angular intervals
 
-For sufficiently large integers j there is an absolute c>0 such that
+The affine construction gives an absolute c>0 such that, for sufficiently large integers j,
 
     r₅(2ʲ) ≥ c · 2ʲ j^(−5/2) 2^(−A j^(1/3)),
     A = 3(2 log₂(3/2) log₂(1/P))^(1/3) = 5.00196626353893…,
@@ -8,7 +8,24 @@ For sufficiently large integers j there is an absolute c>0 such that
 
 Here r₅(N) is the largest size of a subset of {1,…,N} containing no nonconstant arithmetic progression of length five. This excludes every proposed upper profile with a larger coefficient on j^(1/3) and a fixed polynomial prefactor. Determining an upper bound of the displayed order remains open.
 
-## Construction
+## A smaller coefficient using three height regions
+
+The strongest verified version uses
+
+    P = 5744171/88800000,    A = 4.997128904369332… < 5.
+
+It gives the same bound for all sufficiently large j, with these new constants. In particular a putative coefficient 5 is already too large. One angular interval is used on each of the first two height regions, with different centers, and two intervals on the third. Their widths interpolate rational numbers at equally spaced heights. When testing a negative fourth height difference one can reverse the five terms to put their two odd heights in decreasing order. Two linear inequalities then exclude the possible angle configurations. Both expressions are affine on each of finitely many three-dimensional polytopes. An exact computation checks all 88,729 resulting vertices. The one-interval middle chart has width at most 1/4, and the final two-interval chart retains the same angular argument detailed below. The two extra height cuts and the slopes of the piecewise-linear widths only change constant factors in the probability estimate.
+
+A six-part version gives A=4.9983712938… with 1,735 vertices. Run the following with standard Python in this directory. [Full construction and transfer](TerminalDerivation.md) · [Height certificate verifier](check_bent_terminal.py) · [24-part rational data](bent24.json) · [Angular checks in Lean](TerminalWords.lean)
+
+```sh
+python3 check_bent_terminal.py
+python3 check_bent_terminal.py bent24.json
+python3 check_terminal_words.py
+```
+
+## Affine width construction giving 5.00196626353893…
+
 
 Use torus coordinates (s,t). Put e=3/52, B=√1238/240, C=1/6 and g(v)=max(0,C−Bv)/2. For 0<s<4e take |t|<1/8−g(s/e). For 4e<s<1/4+e write u=(s−1/4)/e, L=min((C−Bu)/2,1/10) and R=min(L,(1/4−5L)/3). Use the two open intervals
 
@@ -30,4 +47,6 @@ For an integer input progression f of actual degree t=1 or 2, let q be its nonze
 
 Optimizing over m gives the inner cost 2√(log₂(1/P)log₂ M) in the binary exponent, with polynomial factor (log M)⁻³. The outer interval of length 2/3 uses d dimensions, log₂ M=2j/d+O(log j), and a factor d⁻³ᐟ². Minimizing d log₂(3/2)+2√(2log₂(1/P)j/d) gives A above. Here d is of order j^(1/3), so the combined polynomial factor is j^(−5/2). [Outer five-term construction](FiveTermInterval.md)
 
-Lean 4.33.1 checks the outer interval and a version of the inner local height and angle lemmas with L≤1/16. For L≤1/10 the local angular exclusions use the exact rational verifier above. The measure and optimization estimates use the written proofs. [Outer Lean file](EvenFive.lean) · [Inner Lean file](OptimalTerminal.lean) · [Inner formalization scope](OptimalTerminalAudit.md)
+Lean 4.33.1 checks the outer interval and the deterministic local angle and height lemmas of the affine construction above, including widths up to 1/10. For the piecewise-linear improvement the new height inequalities use the rational polytope verifier. The measure and optimization estimates use the written proofs. [Outer Lean file](EvenFive.lean) · [Angular Lean file](TerminalWords.lean) · [Affine height Lean file](TerminalHeight.lean) · [Formalization scope](TerminalWordsAudit.md)
+
+The same class of permitted height inequalities gives a separate upper bound on the block area of 0.06475134508751502…, compared with the realized 0.06468661036036036…. The upper bound allows measurable width functions in that model. [Continuous upper certificate](TerminalContinuumUpper.md)

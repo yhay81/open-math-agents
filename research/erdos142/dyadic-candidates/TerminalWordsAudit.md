@@ -1,0 +1,11 @@
+# Kernel verification at angular half-width 1/10
+
+`TerminalWords.lean` proves the local angular result for every common $L\le1/10$ and $R=\min(L,(1/4-5L)/3)$. For each folded coordinate $y$, the open bounds are $-4L<y<4L$, with the extra inequality $3y<1-20L$ on branch one. Keeping both upper inequalities simultaneously incorporates both linear pieces of $R$.
+
+`angularCarries` proves that the second third difference is strictly smaller than the first, or both vanish. It derives integer bounds $-3\le b_i\le3$ from the five real coordinates. For each of the 32 branch words, Lean's integer arithmetic tactic verifies the list of possible ordered nonzero pairs consistent with the two congruences and $b_1\ge b_0$. There are 44 such word-pair combinations. For each one Lean derives a contradiction directly from the overlapping linear inequalities on $L,y_0,\ldots,y_4$. This uses the open intervals at the limiting values $L=1/32$ and $L=1/10$ too.
+
+`physicalAngle` starts from quadraticity of the physical torus representatives, expressed as integrality of their third differences. It computes the two integer carries of the folded coordinates and applies the finite result. `toCommon` transports a trimmed physical arc to a single reference pair $L,R$, provided each endpoint has moved by at most the physical trim. `rightWidthLipschitz` proves the constant $5/3$ relative to $L$. `linearInput` rules out a nonzero integer second difference on a quadratic trajectory of such angles.
+
+`TerminalHeight.lean` treats the height separately. Its `heightSign` needs $B\ge0$, $C\le1/6$ and angular deviations bounded in magnitude by $(C-Bu)/2$. The common-branch contradiction uses $3W_1+W_3\le g_0+3g_2$. For distinct branches it proves $2W_1+2W_3\le1/4+g_0+g_4$ from the two height identities and the positivity of $B s_2$. No restriction on the half-width beyond that affine envelope is necessary for this local height proof. The public `upperArc` implication verifies the enclosure even when the right endpoint of branch one is below its center.
+
+Both files can be checked separately with the event-pinned Lean 4.33.1 and Mathlib using `lake env lean -j1 -DwarningAsError=true`. The analytic area, concentration, slope selection and final asymptotic optimizations are separate from these deterministic results.

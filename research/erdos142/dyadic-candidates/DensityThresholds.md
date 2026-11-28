@@ -27,7 +27,7 @@ The improved interval construction rules out both assertions at coefficient 6. M
 
 This raises the leading coefficient from 1/216 to 1/(216 log₂(3/2)). At A, any proposed polynomial prefactor jᵇ must have b≥−1/3. The two-term expansion with an O(m²) error would be necessary and sufficient for a matching estimate at b=−1/3. [Improved interval construction](FiveTermInterval.md) · [Known upper bounds for the threshold](FiveTermUpper.md)
 
-For the [stronger terminal block](AsymmetricTerminalBlock.md) the leading coefficient becomes A*=3(2 log₂(3/2) log₂(6240/(506−3√1238)))^(1/3), with b=−5/2. In particular
+For the [stronger terminal block](AsymmetricTerminalBlock.md) the leading coefficient becomes A*=3(2 log₂(3/2) log₂(88800000/5744171))^(1/3), with b=−5/2. In particular
 
     T₅(m) ≥ (A*)⁻³(m³−(45/2)m² log₂m) − C m².
 

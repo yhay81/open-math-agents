@@ -174,3 +174,42 @@ $$(-1/4+2\eta,\ 1/8+\eta,\ 0,\ 3/8-\eta,\ 1/4-2\eta).$$
 All five belong to the prescribed open arcs. The odd branches are different, and $3t_1+t_3\equiv t_0+3t_2$ and $t_1+3t_3\equiv t_4+3t_2$ hold modulo one. The angles therefore form a torus quadratic. The two third differences of the height are exactly $(1,-1)$, so the height also forms a torus quadratic, of negative fourth height difference. This excludes every $C>1/6$ in the parameter range above.
 
 Even if the height restriction were discarded, at fixed $e$ the relaxed area cannot reach the leading coefficient $5$ with this affine budget. The full expression for $J$ is concave in $(C,B)$: the lower loss is the integral of a positive part of an affine function, and upper gain is the integral of a minimum of affine functions. Its stationary point has $B^2=701/28800$, $C=(2B+13/60)/3$, and $0<C-B<1/16<1/5<C+B/3$, so the interior integral formula applies there. Completing the square in $C$ gives $J=2/15-B/3-(701/86400)/B$ on its optimal $C$ line, maximized at this $B$. The formal relaxed area is $0.06419178037600992\ldots$ and the corresponding leading coefficient is $5.001795889955195\ldots$. The explicit progression above shows why the relaxed optimum is infeasible.
+
+### A nonlinear profile with leading coefficient below five
+
+Keep $e=3/52$, the lower height band $0<s<4e$ and the upper offset $-1/3<u=(s-1/4)/e<1$. Interpolate both of the following lists linearly between successive heights; the values in the table are numerators with common denominator $249568$.
+
+|width|first height|grid spacing|successive numerators|
+|---|---:|---:|---|
+|$g(v)$|$0$|$1/6$|23755, 17898, 14105, 10936, 8079, 5222, 2437, 0|
+|$L(u)$|$-1/3$|$1/6$|31196, 31196, 23755, 17562, 13865, 10792, 7799, 5222, 2437|
+
+Set $g(v)=0$ for $7/6\le v\le4$. The lower physical angle is in $(-1/8+g(s/e),1/8-g(s/e))$. At $-1/3<u<0$ use just the arc $(1/8-L(u),1/8+L(u))$. At $0<u<1$ use both previously described arcs with widths $L(u)$ and $R(u)=\min(L(u),(1/4-5L(u))/3)$. Omit both height interfaces. On the one-arc region $L\le1/8$; on the two-arc region $L\le1/10$.
+
+To exclude a negative fourth height difference, reverse the five terms if necessary to write $x=u_1\ge z=u_3$. Reversal preserves the fourth difference and sends third differences $(1,-1)$ into themselves. Write $y=s_2/e$, $a=s_0/e=3x+z-3y$, $d=s_4/e=x+3z-3y$. The domain is
+$$-1/3\le z\le x\le1,\qquad 0\le a,d\le4,\quad 0\le y\le4/3.$$
+For all such triples the table satisfies
+$$3L(x)+L(z)\le g(a)+3g(y),\qquad
+2L(x)+2L(z)\le1/4+g(a)+g(d).$$
+The first inequality excludes equal odd-angle branches by $3t_1+t_3\equiv t_0+3t_2$. The second excludes different odd-angle branches by $2(t_1-t_3)\equiv t_0-t_4$. The first inequality needs only the displayed orientation: either one of the third-difference relations suffices to exclude an angular quadratic. All pointwise angular inclusions are strict.
+
+To check these two continuous inequalities, cut this three-dimensional domain by the grid planes in the five forms $x,z,y,a,d$ and its orientation boundary $x=z$. Each expression is affine on every resulting polytope. The standard-library script [check_bent_terminal.py](check_bent_terminal.py) enumerates every three-plane intersection by Cramer's rule, retains 1735 distinct feasible vertices and checks both signs exactly. The maximum integer residuals are $0$ and $-16368$ after multiplying by $24\cdot249568$.
+
+Trim both fixed height interfaces $s=4e$ and $s=1/4$ and the moving angular endpoints by $1/m$. The height shells and the bounded Lipschitz constants again put any surviving five-tuple inside fixed-height open arcs for each coordinate. In the negative offset region there is only a single physical arc of width at most $1/4$; the integer third differences in its physical angle vanish directly. Use the lift $y=4(t-1/8)$. The positive offset region uses the two-arc angular certificate of the preceding section. The lower band and both upper regions share the torus projection $(s,t)\mapsto(s,4t)$ for positive-order differences. Thus the rest of the transfer and its factor $j^{-5/2}$ apply unchanged.
+
+The upper-band angle measure is exactly $2L$ at negative offsets and $\min(4L,4L/3+1/12)$ at positive offsets. Its latter breakpoint is the grid point $u=2/3$ where $L=1/32$. Exact trapezoidal integration gives
+$$
+ J=-1/12-2\int_0^4g(v)\,dv+\int_{-1/3}^0 2L(u)\,du+
+ \int_0^1\min(4L(u),4L(u)/3+1/12)\,du=\frac{79991}{2246112},
+$$
+and hence
+$$P=\frac{2513279}{38932608}=0.06455460163367427\ldots,\qquad
+A=3\bigl(2\log_2(3/2)\log_2(1/P)\bigr)^{1/3}=4.998371293839523\ldots<5.$$
+The same script bounds $A<4.9984$ using rational upper and lower remainders for the logarithm series. This is a five-term lower bound on integer progression-free sets.
+
+Two finer profiles use the same proof. Supply [bent12.json](bent12.json) or [bent24.json](bent24.json) as an argument to the same verifier. Their integer lists give successive angular widths with denominator $100000$, at grid spacing $1/n$. The one-arc range ends at $-1/3+\mathrm{cutoff}/n$. The verifier integrates exactly even if the piecewise formula changes slope strictly between grid nodes.
+
+|Spacing|End of one-arc range|Vertices|Exact area|Leading coefficient|
+|---|---:|---:|---:|---:|
+|$1/12$|$-1/12$|11981|$1633269821/25272000000$|$4.99768362353377\ldots$|
+|$1/24$|$-1/24$|88729|$5744171/88800000$|$4.997128904369332\ldots$|
