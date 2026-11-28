@@ -1,0 +1,15 @@
+== dense42 ==
+half length 32, size 20, count 332833
+half length 32, size 21, count 23168
+half length 32, size 22, count 745
+half length 32, size 23, count 0
+EXHAUSTED target 74, parity 42, pairs 1032677394, admissible sides 40043, nodes 124881041
+== dense43 ==
+half length 32, size 21, count 23168
+half length 32, size 22, count 745
+half length 32, size 23, count 0
+EXHAUSTED target 74, parity 43, pairs 34520320, admissible sides 1152, nodes 4410350
+== dense44 ==
+half length 32, size 22, count 745
+half length 32, size 23, count 0
+EXHAUSTED target 74, parity 44, pairs 555025, admissible sides 16, nodes 73549

@@ -1,0 +1,8 @@
+GROUPS 6 branches 6
+0:1 0 group=0 primary=5852383 unresolved=0
+1:1 0 group=1 primary=19648061 unresolved=0
+0:0 0 group=2 primary=20503221 unresolved=0
+0:2 0 group=3 primary=19461215 unresolved=0
+0:2 1 group=4 primary=20034732 unresolved=0
+0:1 1 group=5 primary=4080337 unresolved=0
+All 6 branches excluded a set of size 73; r_5(122) <= 72.

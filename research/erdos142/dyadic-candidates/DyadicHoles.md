@@ -14,6 +14,8 @@ Fix adjacent holes and any d between 2 and q. Select d consecutive blocks contai
 
 Conversely place q holes at xᵢ=k−1+iP for 0≤i<q. Their first point is k−1 and their last is at least qk−k by (1). Every possible difference d satisfies 1≤d≤q, since q<k. In each residue modulo d the first d holes give one representative, at most k−1+(d−1)P≤kd−1. The last d holes do likewise, at positions at least qk−k−(d−1)P≥qk−kd. Consecutive hits in the same residue are dP≤dk apart. Thus along each residue class every k consecutive sites meet a hole.
 
+The [complete test for every interval length](MersenneSaturation.md) also handles the remainder when k does not divide N. It has been checked for the actual extremal function in Lean 4.33.1.
+
 ## The Mersenne diagonal
 
 For k=2q≥6, (1) holds exactly when k−1 is prime. If k−1 is prime it serves as P. Otherwise k−1 has a prime divisor at most q and k,k−2 are even. Hence P≤k−3 and 3(q−1)>k−1. In particular for a≥3,
