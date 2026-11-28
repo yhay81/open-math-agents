@@ -1,0 +1,8 @@
+{
+  "maximum": 96,
+  "number_of_zeroes": 776735,
+  "first_maximizer": 155,
+  "number_of_maximizers": 1,
+  "witness_zip_bytes": 740504,
+  "witness_sha256": "260d7a47cf4717f97b15f3b208c4208911e8da87ea749c1435392f6a0f4d594d"
+}

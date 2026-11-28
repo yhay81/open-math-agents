@@ -1,5 +1,7 @@
 # An explicit gain at dilation 13/8
 
+A finite rounding certificate covers all lengths. For every $n\ge0$ and $k\ge3$ it gives $8595R(n)\le8594R(\lfloor13n/8\rfloor)+96$. In particular, whenever $R(n)>96$, extending the interval to $\lfloor13n/8\rfloor$ increases its extremal size by at least one. Lean also proves the all-length inequality with the larger additive constant 1444. The improvement from 1444 to 96 uses the separately replayable finite certificate. [All-length certificate and proof](rounding.md)
+
 Let R denote the maximum size of a progression-free subset of an integer interval of a given length. For any progression length at least three, the following inequalities imply
 
 **8594 R(13n/8) ≥ 8595 R(n)** whenever 786432 divides n. Consequently the lower limit of R(⌊13n/8⌋)/R(n) is at least **8595/8594** as n tends to infinity. The proof quantifies the flat-interval argument in [Deldor14’s Roth growth note](https://github.com/Deldor14/open-math-agents/blob/89efc98c34189fc5b3916e52a2ed52d313c44744/research/erdos142-hinge/RothGrowth.md).
