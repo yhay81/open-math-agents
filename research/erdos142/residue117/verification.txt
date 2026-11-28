@@ -1,0 +1,97 @@
+Primary C++20 verifier
+EXHAUSTED sparse 0 count 3 deficit 0 0 0 0 0 triples 990400
+EXHAUSTED sparse 0 count 4 deficit 0 0 0 0 1 triples 990400
+EXHAUSTED sparse 0 count 4 deficit 0 0 0 1 0 triples 990400
+EXHAUSTED sparse 0 count 4 deficit 0 0 1 0 0 triples 15326440
+EXHAUSTED sparse 0 count 4 deficit 0 1 0 0 0 triples 15326440
+EXHAUSTED sparse 0 count 5 deficit 0 0 0 0 2 triples 990400
+EXHAUSTED sparse 0 count 5 deficit 0 0 0 1 1 triples 16251200
+EXHAUSTED sparse 0 count 5 deficit 0 0 0 2 0 triples 990400
+EXHAUSTED sparse 0 count 5 deficit 0 0 1 0 1 triples 71432600
+EXHAUSTED sparse 0 count 5 deficit 0 0 1 1 0 triples 71432600
+EXHAUSTED sparse 0 count 5 deficit 0 0 2 0 0 triples 15326440
+EXHAUSTED sparse 0 count 5 deficit 0 1 0 0 1 triples 71432600
+EXHAUSTED sparse 0 count 5 deficit 0 1 0 1 0 triples 71432600
+EXHAUSTED sparse 0 count 5 deficit 0 1 1 0 0 triples 1105419485
+EXHAUSTED sparse 0 count 5 deficit 0 2 0 0 0 triples 15326440
+EXHAUSTED sparse 1 count 4 deficit 0 0 0 0 0 triples 15326440
+EXHAUSTED sparse 1 count 5 deficit 0 0 0 0 1 triples 15326440
+EXHAUSTED sparse 1 count 5 deficit 0 0 0 1 0 triples 15326440
+EXHAUSTED sparse 1 count 5 deficit 0 0 1 0 0 triples 237176659
+EXHAUSTED sparse 1 count 5 deficit 1 0 0 0 0 triples 15326440
+EXHAUSTED sparse 4 count 3 deficit 0 0 0 0 0 triples 990400
+EXHAUSTED sparse 4 count 4 deficit 0 0 0 1 0 triples 990400
+EXHAUSTED sparse 4 count 4 deficit 0 0 1 0 0 triples 15326440
+EXHAUSTED sparse 4 count 4 deficit 0 1 0 0 0 triples 15326440
+EXHAUSTED sparse 4 count 4 deficit 1 0 0 0 0 triples 990400
+EXHAUSTED sparse 4 count 5 deficit 0 0 0 2 0 triples 990400
+EXHAUSTED sparse 4 count 5 deficit 0 0 1 1 0 triples 71432600
+EXHAUSTED sparse 4 count 5 deficit 0 0 2 0 0 triples 15326440
+EXHAUSTED sparse 4 count 5 deficit 0 1 0 1 0 triples 71432600
+EXHAUSTED sparse 4 count 5 deficit 0 1 1 0 0 triples 1105419485
+EXHAUSTED sparse 4 count 5 deficit 0 2 0 0 0 triples 15326440
+EXHAUSTED sparse 4 count 5 deficit 1 0 0 1 0 triples 16251200
+EXHAUSTED sparse 4 count 5 deficit 1 0 1 0 0 triples 71432600
+EXHAUSTED sparse 4 count 5 deficit 1 1 0 0 0 triples 71432600
+EXHAUSTED sparse 4 count 5 deficit 2 0 0 0 0 triples 990400
+Exhausted all residue classes of size at most five.
+
+      252.45 real       246.54 user         1.17 sys
+            28360704  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                6253  page reclaims
+                   7  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   3  voluntary context switches
+              209706  involuntary context switches
+       1928639974256  instructions retired
+        815369521531  cycles elapsed
+            27886000  peak memory footprint
+
+Positive control
+WITNESS 1 2 4 6 7 8 9 11 12 13 14 18 20 21 22 23 30 35 36 37 40 41 42 43 45 46 47 48 53 55 56 57 60 65 66 67 68 70 71 72 73 78 80 81 82 85 86 87 88 90 91 92 93 95 96 97 98 103 105 106 107 110 111 112 113 115 116 117
+real 0.23
+user 0.03
+sys 0.00
+
+Independent C++20 checker
+CHECKED 0 0 0 0 0 2 triples 990400 scans 0
+CHECKED 0 0 0 0 1 1 triples 16251200 scans 0
+CHECKED 0 0 0 0 2 0 triples 990400 scans 0
+CHECKED 0 0 0 1 0 1 triples 71432600 scans 2
+CHECKED 0 0 0 1 1 0 triples 71432600 scans 4
+CHECKED 0 0 0 2 0 0 triples 15326440 scans 0
+CHECKED 0 0 1 0 0 1 triples 71432600 scans 7
+CHECKED 0 0 1 0 1 0 triples 71432600 scans 0
+CHECKED 0 0 1 1 0 0 triples 1105419485 scans 1
+CHECKED 0 0 2 0 0 0 triples 15326440 scans 0
+real 168.40
+user 166.27
+sys 0.48
+CHECKED 1 0 0 0 0 1 triples 15326440 scans 0
+CHECKED 1 0 0 0 1 0 triples 15326440 scans 0
+CHECKED 1 0 0 1 0 0 triples 237176659 scans 1
+CHECKED 1 1 0 0 0 0 triples 15326440 scans 0
+real 14.69
+user 14.38
+sys 0.05
+CHECKED 4 0 0 0 2 0 triples 990400 scans 0
+CHECKED 4 0 0 1 1 0 triples 71432600 scans 0
+CHECKED 4 0 0 2 0 0 triples 15326440 scans 0
+CHECKED 4 0 1 0 1 0 triples 71432600 scans 0
+CHECKED 4 0 1 1 0 0 triples 1105419485 scans 4
+CHECKED 4 0 2 0 0 0 triples 15326440 scans 0
+CHECKED 4 1 0 0 1 0 triples 16251200 scans 0
+CHECKED 4 1 0 1 0 0 triples 71432600 scans 0
+CHECKED 4 1 1 0 0 0 triples 71432600 scans 0
+CHECKED 4 2 0 0 0 0 triples 990400 scans 0
+real 173.58
+user 169.97
+sys 0.64
