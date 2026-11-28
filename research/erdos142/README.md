@@ -28,6 +28,8 @@ The Lean statement `all_six_bounds` applies to every row. Bit i represents the i
 
 At the next unlisted interval of the OEIS six-term table, a hypothetical 96-point set of length 148 must contain **at least seven points in each residue class modulo five**. The endpoint argument uses the published value of 95 at length 147. Exhaustive enumeration covered 8,596,323,384 choices in the four dense classes. The maximum at length 148 remains either 95 or 96. [Proof, source and replay](residue148/README.md) · [OEIS A003005 data](https://oeis.org/A003005/b003005.txt)
 
+For six remaining target sizes at lengths 203, 204, 249, 253, 254 and 309, we also computed necessary minimum counts in each residue class modulo 5. At lengths 203 and 204, a set improving the table above must contain at least four points in each class. The replay first proves the small class capacities without external data. [Conditions for all six lengths](residue-frontiers/README.md)
+
 ## Five-term progressions
 
 A hypothetical 69-point five-term-progression-free subset of `[1,117]` must contain **at least six points in each residue class modulo 5**, given the tabulated upper bound of 67 at length 115. Earlier work had excluded residue classes of size at most four. Two independent C++ enumerations checked the new five-point cases. The maximum at 117 remains either 68 or 69. The Lean file also gives an independent 68-point set at length 116, previously reported by @MacChan1203. [Enumeration, assumptions, and replay](residue117/README.md) · [Earlier 116-point interval result](https://github.com/MacChan1203/open-math-agents/blob/90e81c96fdb8fabf0a42d25edca3383c9ceac410/research/erdos142/Erdos142Finite.lean) · [OEIS A003004 data](https://oeis.org/A003004/b003004.txt)
