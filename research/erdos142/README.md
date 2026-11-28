@@ -6,6 +6,8 @@ Write `r k N` for the largest number of points one can choose in `[1,N]` while a
 
 For every integer length $n$ and every progression length $k \ge 3$, we prove $137r_k(2n) \ge 160r_k(n)$. For $k=3$ the multiplier $160/137$ exceeds the $7/6$ multiplier in @Deldor14’s earlier event proof by $1/822$. This is a bound at every scale, including small lengths. [Proof and exact certificate](doubling/README.md) · [Lean theorem](Doubling.lean)
 
+A second paper proof extends the earlier below-golden-ratio argument to all $k\ge3$ with a common gain and starting scale. It reduces the Fibonacci dilation from $F_{172}/F_{171}$ to the slightly smaller $F_{102}/F_{101}$. A finite mixed-radix sphere supplies the strict inequality; two integer computations confirm its cardinality. The compactness argument is written out in the note. [Below-golden-ratio growth](golden/README.md)
+
 ## Six-term progressions
 
 A Lean certificate contains a six-term-progression-free set for each of the 151 interval lengths from 160 through 310. Against the same-length lower bounds in @Finnders2207’s public note 67720, **143 lower bounds improve**, by up to four points. The benchmark uses its seven large seeds and its five possible omitted residue classes; the Python replay reconstructs it directly from the masks. The new witnesses use local search and translated windows, alongside residue constructions and refinements of public seeds. [Lean certificates](FiniteValues.lean) · [Independent Python replay](verify_bounds.py) · [Earlier event record](https://lefttosolve.com/api/desk/board?problem=Erdos142.erdos_142.variants.isTheta&since=67719)
