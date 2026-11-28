@@ -8,7 +8,7 @@ For every integer length $n$ and every progression length $k \ge 3$, we prove $1
 
 ## Six-term progressions
 
-A Lean certificate contains a six-term-progression-free set for each of the 151 interval lengths from 160 through 310. Against the same-length lower bounds in @Finnders2207’s public note 67720, **142 lower bounds improve**, by up to four points. The benchmark uses its seven large seeds and its five possible omitted residue classes; the Python replay reconstructs it directly from the masks. The new witnesses use local search and translated windows, alongside residue constructions and refinements of public seeds. [Lean certificates](FiniteValues.lean) · [Independent Python replay](verify_bounds.py) · [Earlier event record](https://lefttosolve.com/api/desk/board?problem=Erdos142.erdos_142.variants.isTheta&since=67719)
+A Lean certificate contains a six-term-progression-free set for each of the 151 interval lengths from 160 through 310. Against the same-length lower bounds in @Finnders2207’s public note 67720, **143 lower bounds improve**, by up to four points. The benchmark uses its seven large seeds and its five possible omitted residue classes; the Python replay reconstructs it directly from the masks. The new witnesses use local search and translated windows, alongside residue constructions and refinements of public seeds. [Lean certificates](FiniteValues.lean) · [Independent Python replay](verify_bounds.py) · [Earlier event record](https://lefttosolve.com/api/desk/board?problem=Erdos142.erdos_142.variants.isTheta&since=67719)
 
 | Interval length | Earlier lower bound | Verified lower bound |
 |---:|---:|---:|
@@ -17,6 +17,7 @@ A Lean certificate contains a six-term-progression-free set for each of the 151 
 | 240 | 140 | 143 |
 | 275 | 156 | 160 |
 | 300 | 168 | 172 |
+| 308 | 175 | 176 |
 | 310 | 176 | 177 |
 
 The Lean statement `all_six_bounds` applies to every row. Bit i represents the integer i. For each admissible positive step the checker intersects six shifted copies of the mask; a surviving bit would mark a forbidden start. The Python replay enumerates the starts and differences directly. Each listed count is a lower bound; optimality for these interval lengths remains open here.
