@@ -1,5 +1,10 @@
 # Candidate functions on powers of two
 
+
+**Growth at typical dyadic scales.** For fixed k, the actual values satisfy rₖ(2ʲ⁺ʰ) ∼ 2ʰrₖ(2ʲ) uniformly over growing windows at almost every exponent. Every maximizing set at those scales also fills each sufficiently long arithmetic progression with asymptotically its optimal density. [Bounds, exceptional sets and sparse tables](TypicalDyadicGrowth.md) · [Fourier estimates](DyadicMajorArcs.md) · [Finite Lean lemmas](DyadicPlateaux.lean)
+
+**Uniform tests and finite obstructions.** A large progression-free set can match the interval on any predetermined finite family of bounded tests. A separate four-term construction also realizes many parallel triples for every short displacement. [Test bounds](FlatTests.md) · [Simultaneous six-point patterns](FlatPopularSix.md). If both short residue classes modulo five have 18 sites in a five-free subset of [1,128], its exact maximum is 73. [Enumeration and witness](finite128/short-fibers/README.md)
+
 For fixed k, write Rₖ(j)=rₖ(2ʲ). No matching explicit upper and lower profile is known from this work for k≥3.
 
 **Both parameters powers of two.** For k=2ᵃ and a≥3, the true value rₖ(2²ᵃ⁻¹) attains the disjoint-block upper bound precisely when k−1 is prime. A prime-gap formula gives exact answers across a strip of dyadic lengths, including r₁₆(128)=119, r₃₂(512)=496 and r₂₅₆(32768)=32638. [Criterion, proof and examples](DyadicHoles.md) · [All interval lengths, with Lean](MersenneSaturation.md) · [Reproducible checks](check_dyadic_holes.py)

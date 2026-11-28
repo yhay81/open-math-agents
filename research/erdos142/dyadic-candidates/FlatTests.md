@@ -1,0 +1,31 @@
+# Progression-free sets uniform on any predetermined family of tests
+
+Let $k\ge3$ be fixed and let $\mathcal F$ consist of $J$ complex-valued functions on $[1,N]$, each bounded by one in absolute value. Given $0<\eta<1/100$, one can find a $k$-term-progression-free set $A\subset[1,N]$ with
+$$\left|\sum_{x\in A}f(x)-\frac{|A|}{N}\sum_{x=1}^N f(x)\right|\le C\eta |A|\quad(f\in\mathcal F),$$
+and
+$$|A|\ge c_k r_k(N)\left(\frac{\eta^3}{\log(4J+4)}\right)^{1/(k-2)}.$$
+The finite size requirement is $Q\le N$ for the modulus below. In particular it holds for large $N$ if $J\le N^{O(1)}$ and $\eta=N^{-o(1)}$. The family must be fixed before the set is chosen. It may depend on $N$, $k$, or the input extremal numbers.
+
+At $k=4$ the guaranteed fraction of the true extremal number is at least $c\eta^{3/2}/\sqrt{\log(4J+4)}$. For example, simultaneous tests can include all long arithmetic progressions, all real linear characters, and all real polynomial phases of bounded degree with arbitrary coefficients. For Fourier tests the comparison is with the **uniform measure on the actual interval**, including the nonzero mean of a slowly varying phase.
+
+## Independent choices with no repeated residues
+
+Choose a prime $m\ge k$ of order $\max(k,\eta^{-2}\log(4J+4))$ with a sufficiently large absolute multiplier. Set
+$$L=\left\lceil (100m/\eta)^{1/(k-2)}\right\rceil,\qquad Q=mL,\qquad H=\lceil N/Q\rceil,\qquad P=2H+1.$$
+Write $n\in[1,N]$ as $n=1+r+Qx$ with $0\le r<Q$. Choose independently for every $i\in\{0,\ldots,m-1\}$ one of the $L$ residues $r\equiv i\pmod m$ uniformly and a uniform translation $g_i$ modulo $P$. Take an extremal set $S\subset[0,H-1]$ of size $s=r_k(H)$. Its image in $\mathbb Z/P$ is cyclically $k$-free: any three successive representatives in its short interval satisfying a modular midpoint equation satisfy the same ordinary equation. Since their differences are then constant, any nonzero modular progression in the set would yield an integer progression or its reverse. Also $s\ge r_k(N)/Q$ by an interval partition.
+
+On the selected residue for group $i$, keep the sites with $x+g_i\in S\pmod P$. The $m$ choices are independent and each contributes at most $s$ sites. Every site has the same initial probability $\gamma=s/(LP)$; in particular $\gamma N\ge ms/5$ since $Q\le N$ and $P\le5N/Q$.
+
+For a particular real test, each slot contributes a variable in $[-s,s]$. Hoeffding's exponential estimate gives a probability at most $2\exp(-c\eta^2 m)$ that the raw sum differs from $\gamma\sum f$ by more than $\eta ms$. This follows directly by centering, dividing each slot by $2s$, bounding the centered one-slot exponential moment by $\exp(\lambda^2)$ for $0\le\lambda\le1$, and multiplying the moments. Include the constant test and take both real components of the given tests. The chosen $m$ makes their total failure probability less than one quarter.
+
+Any nonconstant modular $k$-term progression supported on the selected residues modulo $Q$ has step nonzero modulo $m$. Otherwise all its points would be in the same group, and its first two could not both have been chosen. For a step nonzero modulo $m$, the first $k$ positions use distinct groups, hence its probability is exactly $L^{-k}$. There are at most $Q^2$ ordered modular progressions. Their expected number is at most $m^2/L^{k-2}\le\eta m/100$. By Markov there is a choice passing all the tests with at most $\eta m$ bad progressions. Delete one whole selected residue from each bad progression, skipping one if it has already been hit. This costs at most $\eta ms$ sites in total and changes each test sum by at most that amount.
+
+A surviving $k$-term progression would have step divisible by $Q$, as its projection to the low residues must be constant. It would then lie in one translate of $S$ at high coordinates which all belong to $[0,H-1]$, so a nonzero step cannot occur. The constant test gives $|A|\ge ms/6\ge r_k(N)/(6L)$. Recentering from $\gamma$ to $|A|/N$ and using the test estimates gives the claimed inequality with an absolute constant. These estimates are independent of how expensive it is to evaluate the tests.
+
+## Real phases, progressions, and the first-crossing problem
+
+For $e(t)=\exp(2\pi i t)$ and fixed $d$, cover each real coefficient of $e(\sum_{v=1}^d a_v n^v)$ modulo one by a mesh of width $c\eta/(dN^v)$. A nearest mesh point gives a pointwise error at most $\eta$. The test count has logarithm $O_d(\log N+\log(1/\eta))$. This controls even irrational coefficients, without any rational approximation assumption on the phase. The indicator of every arithmetic progression can be included at an additional cost of at most $N^3$ tests. Thus the same set is distributed on every progression of length much larger than $\eta N$ in the correct relative proportion. Sets of positive complexity beyond these examples are covered whenever their bounded test functions have a comparably small uniform net.
+
+Put $x=r_4(N)/N$ and $y=r_3(N)/N$. At tolerance $\eta=y^a$, with any fixed $a>0$, a predetermined family of polynomial size admits a four-free set with density at least $x y^{3a/2+o(1)}$. Behrend gives $y=N^{-o(1)}$, so the finite size condition holds. The known three-term upper bound gives $\log\log N=o(\log(1/y))$, absorbing the square root of the logarithm in the retained fraction. At tolerances equal to inverse fixed powers of $\log N$ the loss in the logarithmic density index is just $o(1)$. In particular both extreme relative exponents of the true $r_4$ are unchanged when the maximizing family is restricted to sets with such test discrepancy. A positive-power upper estimate $C N y^{1/2+\delta}$ for all such uniformly distributed sets at tolerance $y^a$ implies an unrestricted exponent strictly above $1/2$ whenever $\delta>3a/2$. The resulting restricted upper estimate is open. [Critical index of the event step](H2CriticalExponent.md) · [Three-term estimate](https://arxiv.org/abs/2603.27045v3)
+
+The low residues here prohibit every fixed small nonzero step of a $k$-term progression. This construction guarantees test discrepancy and size. Simultaneously forcing the specific short *three*-term configurations in the event's four-free upper-bound child requires a separate construction. [Simultaneous test uniformity and parallel triples](FlatPopularSix.md)
