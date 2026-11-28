@@ -1,5 +1,7 @@
 # Necessary residue occupancies at size 74 in 128 positions
 
+[A later complete calculation raises this minimum to six.](six/README.md)
+
 Any five-term-progression-free set of 74 elements in \([1,128]\) has **at least five points in every residue class modulo five**. More generally if its size is \(m\ge74\), every class has at least \(m-69\) points. To see the latter, remove \(m-74\) points from the class being tested, exhausting it if necessary before removing other points, and apply the 74-point result. This remains a restriction on possible witnesses. It does not exclude size 74.
 
 The computation requires C++20, uses one CPU thread, and has no numerical input files or external ranks.

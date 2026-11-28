@@ -1,0 +1,125 @@
+== upto4 ==
+width 25 size 16 masks 22413
+width 25 size 17 masks 893
+width 25 size 18 masks 2
+width 25 size 19 masks 0
+width 26 size 16 masks 122894
+width 26 size 17 masks 11570
+width 26 size 18 masks 270
+width 26 size 19 masks 0
+exhausted sparse 0 size 2 cases so far 1
+exhausted sparse 0 size 3 cases so far 5
+exhausted sparse 0 size 4 cases so far 15
+exhausted sparse 1 size 2 cases so far 16
+exhausted sparse 1 size 3 cases so far 20
+exhausted sparse 1 size 4 cases so far 30
+exhausted sparse 3 size 2 cases so far 31
+exhausted sparse 3 size 3 cases so far 35
+exhausted sparse 3 size 4 cases so far 45
+45 cases, 389756020 dense triples, zero completions
+== long5 ==
+width 25 size 15 masks 170132
+width 25 size 16 masks 22413
+width 25 size 17 masks 893
+width 25 size 18 masks 2
+width 25 size 19 masks 0
+width 26 size 15 masks 614744
+width 26 size 16 masks 122894
+width 26 size 17 masks 11570
+width 26 size 18 masks 270
+width 26 size 19 masks 0
+case 1 triples 145800
+case 2 triples 65245500
+case 3 triples 130345200
+case 4 triples 130491000
+case 5 triples 136738800
+case 6 triples 352050030
+case 7 triples 358297830
+case 8 triples 358780050
+case 9 triples 359262270
+case 10 triples 359263350
+case 11 triples 365511150
+case 12 triples 580822380
+case 13 triples 587070180
+case 14 triples 607734200
+case 15 triples 628398220
+case 16 triples 628444500
+case 17 triples 628926720
+case 18 triples 629408940
+case 19 triples 629455220
+case 20 triples 629456300
+exhausted sparse 0 size 5 cases so far 20
+case 21 triples 629602100
+case 22 triples 694701800
+case 23 triples 759801500
+case 24 triples 759947300
+case 25 triples 766195100
+case 26 triples 981506330
+case 27 triples 987754130
+case 28 triples 988236350
+case 29 triples 988718570
+case 30 triples 988719650
+case 31 triples 994967450
+case 32 triples 1210278680
+case 33 triples 1216526480
+case 34 triples 1237190500
+case 35 triples 1257854520
+case 36 triples 1257900800
+case 37 triples 1258383020
+case 38 triples 1258865240
+case 39 triples 1258911520
+case 40 triples 1258912600
+exhausted sparse 1 size 5 cases so far 40
+40 cases, 1258912600 dense triples, zero completions
+== short5_shapes ==
+width 25 size 15 masks 170132
+width 25 size 16 masks 22413
+width 25 size 17 masks 893
+width 25 size 18 masks 2
+width 25 size 19 masks 0
+width 26 size 15 masks 614744
+width 26 size 16 masks 122894
+width 26 size 17 masks 11570
+width 26 size 18 masks 270
+width 26 size 19 masks 0
+case 1 sizes 18,18,18,5,15 triples 19683000
+case 2 sizes 18,18,16,5,17 triples 84782700
+case 3 sizes 18,18,15,5,18 triples 84928500
+case 4 sizes 18,17,16,5,18 triples 91176300
+case 5 sizes 18,16,18,5,17 triples 156276000
+case 6 sizes 18,16,17,5,18 triples 162523800
+case 7 sizes 18,15,18,5,18 triples 162669600
+case 8 sizes 17,18,16,5,18 triples 168917400
+case 9 sizes 17,17,17,5,18 triples 436647200
+case 10 sizes 17,16,18,5,18 triples 442895000
+case 11 sizes 16,18,18,5,17 triples 507994700
+case 12 sizes 16,18,17,5,18 triples 514242500
+case 13 sizes 16,17,18,5,18 triples 520490300
+case 14 sizes 15,18,18,5,18 triples 520636100
+exhausted sparse 3 size 5 cases so far 14
+14 cases, 520636100 dense triples, zero completions
+== short5_final ==
+width 25 size 15 masks 170132
+width 25 size 16 masks 22413
+width 25 size 17 masks 893
+width 25 size 18 masks 2
+width 25 size 19 masks 0
+width 26 size 15 masks 614744
+width 26 size 16 masks 122894
+width 26 size 17 masks 11570
+width 26 size 18 masks 270
+width 26 size 19 masks 0
+positive 73 control passed
+testing 17 18 18 5 16
+closed 1 pairs 72900 excluded by sparse tests 70938 fallback triples 22700340
+testing 18 17 18 5 16
+closed 2 pairs 145800 excluded by sparse tests 135322 fallback triples 121230460
+testing 18 18 17 5 16
+closed 3 pairs 218700 excluded by sparse tests 201721 fallback triples 196447030
+testing 18 17 17 5 17
+closed 4 pairs 459810 excluded by sparse tests 442570 fallback triples 199466800
+testing 17 18 17 5 17
+closed 5 pairs 700920 excluded by sparse tests 682618 fallback triples 211754140
+testing 17 17 18 5 17
+closed 6 pairs 942030 excluded by sparse tests 923498 fallback triples 214415240
+all six remaining cases excluded
