@@ -1,0 +1,1 @@
+1080 direct finite moment checks, with a strictly positive lower-bound correction in 1080

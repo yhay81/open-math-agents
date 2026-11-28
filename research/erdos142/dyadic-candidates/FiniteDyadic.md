@@ -14,3 +14,7 @@ These are the extremal cardinalities on [1,N]. A single integer is a published e
 | 7 | 128 | 32 | 53 | 73–75 | 87 |
 
 Published exact values are from Cariboni’s tables for the OEIS entries. [Three terms](https://oeis.org/A003002/b003002.txt) · [Four terms](https://oeis.org/A003003/b003003.txt) · [Five terms](https://oeis.org/A003004/b003004.txt) · [Six terms](https://oeis.org/A003005/b003005.txt). The finite proof at 128 takes r₅(115)≤67 from the five-term table. [Proof and replay](finite128/upper75/README.md).
+
+For the ordinary interval [1,128], imposing the central reflection x↦129−x gives maximum 72, with 555 extremizers. Allowing **any** nonidentity affine symmetry x↦ux+v modulo 128 gives maximum 73. The progression test itself always uses ordinary intervals. Thus a 74- or 75-point witness must have a trivial affine stabilizer. The unrestricted maximum remains between 73 and 75. [Central reflection and near-symmetry](finite128/central-symmetry/README.md) · [Full affine symmetry exclusion and positive control](finite128/affine-symmetry/README.md) · [440 witnesses on 129 sites with a two-point residue](finite128/donors129/README.md)
+
+At $2^{30}$ the peak-height and minimum-crossing-time bounds sharpen the five-term upper bound to 619,421,368. The replay checks 1,080 small cases. The finite-mode result uses the 115-site premise and the linked finite certificates. [Peak bound](finite128/peaks/README.md) · [Short-prefix certificates](finite128/peak-prefix/README.md)

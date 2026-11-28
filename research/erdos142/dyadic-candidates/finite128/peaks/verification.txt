@@ -1,0 +1,6 @@
+finite D 18451 a 10644 B(r) 143178 supporting slope 17574/7 old deduction 2067 first improved upper 619421646 additional doubled term 296321328754877368
+finite uniform peak deductions [116863, 117140, 117141, 117141, 117141] final upper 619421368 integer rejection margin 752364487880
+full D 18451 a 10644 B(r) 143178 supporting slope 17574/7 old deduction 2067 first improved upper 619421645 additional doubled term 296321781976839956
+full uniform peak deductions [116863, 117140, 117141, 117141, 117141] final upper 619421368 integer rejection margin 1525398973538
+single D 18451 a 10644 B(r) 143178 supporting slope 17574/7 old deduction 2063 first improved upper 619421662 additional doubled term 296321337910644828
+single uniform peak deductions [116860, 117136, 117137, 117137, 117137] final upper 619421385 integer rejection margin 446826108076

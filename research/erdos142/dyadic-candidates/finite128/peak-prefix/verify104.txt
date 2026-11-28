@@ -1,0 +1,2 @@
+parity=0 compressed length=52 dense sizes 33..35 nodes=110342915 masks=402152 after quick=388115 completions=0 elapsed=7.05221
+Verified r5(104) <= 64 independently of the tables.

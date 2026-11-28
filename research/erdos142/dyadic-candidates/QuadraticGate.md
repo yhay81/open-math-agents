@@ -46,4 +46,11 @@ Use the construction in the linked interval proof with η=1/2. All low residue m
 
 In the band L≤N−d≤2L, the ordinary pairs counted join two endpoint intervals of length at most 2L+1. There are at most rₖ(2L+1)² pairs in total across the band, hence some shift has at most C rₖ(L)²/L, also an upper bound for the number of configurations. [Residue templates, the carry ruler, endpoint trials and upper bound](NearlyAllShifts.md)
 
-The affine mean, covariance bound, independent two-trial estimate and implication from uniform color intersections to all difference counts have now been checked in Lean. The Fourier estimate above supplies the color-intersection hypothesis on paper. [Finite probability proof](QuadraticAffineTrials.lean)
+The affine mean, covariance bound, independent two-trial estimate and implication from uniform color intersections to all difference counts have now been checked in Lean. The standalone certificate below now includes the Fourier estimate and the interval transfer. [Finite probability proof](QuadraticAffineTrials.lean)
+
+
+## Fully checked half-interval theorem
+
+A single absolute $N_0$ works for every $k\ge5$. At every $N\ge N_0$ there exists a $k$-progression-free $A\subset[1,N]$ of size at least $r_k(N)/32000$ with
+$$|A\cap(A-h)|\ge \frac{r_k(N)^2}{1{,}024{,}000{,}000N}\quad(0\le h\le\lfloor N/2\rfloor).$$
+Every $k$-free subset has some $1\le h\le\lfloor N/2\rfloor$ with count at most $r_k(N)^2/N$. The Lean theorem is `Erdos142QuadraticInterval.sharp_one`. Its 1,512-line source imports only the formal problem definition and Mathlib, and credits the upstream interval lemmas. A full kernel check with warnings treated as errors passed. The ten audited declarations (including the final theorem) use only propext, Classical.choice and Quot.sound. This source proves the pair bound in the displayed range. The parallel-triple endpoint result uses the separate interval argument above. [Standalone Lean proof](QuadraticPopularDifferences.lean)
