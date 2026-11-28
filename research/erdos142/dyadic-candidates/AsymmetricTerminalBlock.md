@@ -8,9 +8,11 @@ The affine construction gives an absolute c>0 such that, for sufficiently large 
 
 Here r₅(N) is the largest size of a subset of {1,…,N} containing no nonconstant arithmetic progression of length five. This excludes every proposed upper profile with a larger coefficient on j^(1/3) and a fixed polynomial prefactor. Determining an upper bound of the displayed order remains open.
 
+The updated area and quartic height estimate give A=4.997015989747404… and the polynomial factor j^(−1). [Updated proof](QuarticHeightShell.md)
+
 ## A smaller coefficient using three height regions
 
-The strongest verified version uses
+The original 24-segment version uses
 
     P = 5744171/88800000,    A = 4.997128904369332… < 5.
 
