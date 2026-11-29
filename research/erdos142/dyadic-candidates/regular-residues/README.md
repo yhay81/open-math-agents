@@ -47,4 +47,17 @@ Uniform hole marginals would require $6\le4$. The [standard-library verifier](ve
 
 For 128 the three long classes modulo five have size 26 and the two short ones have size 25. Omit each long class with probability $3/16$ and each short one with probability $7/32$. Take 17 free points independently in each remaining class using its certificate. Every configuration is five-free and has 68 points. Each individual point is selected with probability $17/32$. Thus $b_5(128)\ge68$. The one-omitted-class construction cannot exceed 68 here. This gives no upper bound of 68 for unrestricted balanced families. At the ordinary square $25$ the balanced family of size 17 exceeds the cyclic maximum of 16.
 
-An unrestricted 70-point balanced family on the interval of length 128 is given by 64 weighted reflection pairs. The exact weights give every point inclusion probability 70/128. The verifier checks all 1,984 ordinary five-term progressions (steps 1 through 31) on all 128 masks. [Integer weights](hybrid70.json) · [Standard-library replay](verify_hybrid.py)
+## Exact optimum of the one-omitted-class construction with unrestricted inner sets
+
+Individual classes can use differently biased subsets at different sizes. Their biases can cancel in the final law. In the present interval this raises the one-omitted-class optimum to **69**. A state specifies the length of the omitted class and the multiset of the four surviving sizes at each of the two class lengths. The [69-point certificate](factor69.json) chooses a random state. Within each class length, assign the specified sizes to the actual residues by a uniform random permutation, including the zero slot when present. Choose an inner set from the locally listed masks of its length and size, with probability proportional to the listed weight, then reflect with probability one half. The certificate matches the local total weights to the expected slot multiplicities and gives exactly 69/128 at each site. [Exact rational replay](verify69.py)
+
+For the sharp upper bound, assign nonnegative reflection-symmetric weights to the sites of each class. On 25 sites the weights sum to 333 and the maximum weight of a five-free subset is 228. On 26 sites the corresponding numbers are 3496 and 2386. Dividing by these maxima, every occupied class contributes at most one. If at most four classes are occupied, uniform marginals imply
+$$
+\frac L{128}\left(2\,\frac{111}{76}+3\,\frac{1748}{1193}\right)\le4,
+\qquad L\le\frac{23211008}{331695}<70.
+$$
+The [integer verifier](verify70.py) lists the weights and exhausts the two small weighted independence problems. The same argument gives $L\le dn/\sum_i\chi_f(H_i)$ whenever at most $d$ classes are occupied and the allowed sets in class $i$ are independent in $H_i$.
+
+## An unrestricted balanced 70-point family
+
+Combining the one-omitted-class sets with independently rechecked dense masks from the concurrent finite search gives **$b_5(128)\ge70$**. The mask pool comes from the event team's current 71-, 72-, and 73-point witness files. A linear program over the reflected incidence vectors finds 64 positively weighted pairs. Its basic solution was reconstructed over the rationals. The released proof requires only the [64 reflection pairs](hybrid70.json) and the [standard-library verifier](verify_hybrid.py), which checks all 1,984 ordinary five-term progressions in each actual set, the size, the sum of the probabilities, and exact marginal $70/128$ for each of the 128 sites. Run `python3 verify_hybrid.py hybrid70.json` from this directory. This proves a lower bound on the ordinary interval and shows that every equally balanced 70-point family includes some sample meeting all five residues.

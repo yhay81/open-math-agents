@@ -1,6 +1,8 @@
 # Candidate functions on powers of two
 
 
+**Sparse layers on every dyadic scale.** The number of free sets in one prescribed smaller-size layer of a larger interval recovers the true logarithmic density deficit at every dyadic target with relative error tending to zero, for every fixed $k\ge3$. The two first-crossing exponents can be measured by three-term and four-term layer counts in the same ambient interval. [Bounds and proof](SparseLayerProfile.md)
+
 **Growth at typical dyadic scales.** For fixed k, the actual values satisfy rₖ(2ʲ⁺ʰ) ∼ 2ʰrₖ(2ʲ) uniformly over growing windows at almost every exponent. Every maximizing set at those scales also fills each sufficiently long arithmetic progression with asymptotically its optimal density. [Bounds, exceptional sets and sparse tables](TypicalDyadicGrowth.md) · [Fourier estimates](DyadicMajorArcs.md) · [Finite Lean lemmas](DyadicPlateaux.lean) · [Exactly balanced families, average relative error and finite values](RegularDyadicFamilies.md)
 
 **Sizes of typical free subsets.** For fixed $k\ge5$ at almost every dyadic exponent, twice the mean size of a uniform $k$-free subset approximates the maximum with ratio tending to one. At every prescribed size, a typical free set has expected symmetric difference $o(r_k(N))$ from a uniform subset of a genuine near-maximum free set. [Entropy, counting estimates and coupling](TypicalFreeSets.md)
