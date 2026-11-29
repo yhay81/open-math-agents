@@ -1,0 +1,8 @@
+prime 5 length 6 remainder 1 admissible principal-column configurations 1
+prime 5 length 6 remainder 2 admissible principal-column configurations 4
+prime 7 length 9 remainder 1 admissible principal-column configurations 1
+prime 7 length 9 remainder 2 admissible principal-column configurations 18
+prime 7 length 9 remainder 3 admissible principal-column configurations 145
+prime 7 length 9 remainder 4 admissible principal-column configurations 1250
+prime 11 length 12 remainder 1 admissible principal-column configurations 1
+prime 11 length 12 remainder 2 admissible principal-column configurations 4
