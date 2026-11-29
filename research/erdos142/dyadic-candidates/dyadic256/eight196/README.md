@@ -1,6 +1,6 @@
 # Eight-term progressions on 256 ordinary sites
 
-The proved bounds are **192 ≤ r₈(256) ≤ 196**. The only input for the upper bound is the complete classification of the four 99-point maximum subsets of the 128-site interval. The companion [128-site verifier and witnesses](../public/README.md) reconstructs that classification with `./check 8`.
+The proved bounds are **192 ≤ r₈(256) ≤ 196**. The only input for the upper bound is the complete classification of the four 99-point maximum subsets of the 128-site interval. The companion [128-site verifier and witnesses](../README.md) reconstructs that classification with `./check 8`.
 
 Use `python3 packing.py` for the remaining argument. Thin a putative 197-point example to exactly 197 points. Its two 128-site halves must have sizes 99 and 98. Reflect the entire interval if necessary to put the 99-point half on the left. For each of the four classified left masks the certificate lists ordinary progressions of eight points whose left sites are all selected. Their right-site sets are nonempty and pairwise disjoint. The respective families have 33, 36, 36 and 33 members. Each member requires its own missing site on the right. A 98-point right half has only 30 missing sites, which rules out the putative example. The verifier checks each family directly as sets of integer coordinates.
 

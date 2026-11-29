@@ -1,10 +1,10 @@
 # The sharp density scale when some progressions are allowed
 
 For k≥3 and integers 1≤L≤N, let Tₖ(A) count ordinary k-term progressions in A⊆[N] with positive common difference, each once. Define Hₖ(N,L) as the largest density |A|/N subject to Tₖ(A)≤N|A|/L. Write ρₖ(L)=rₖ(L)/L. Uniformly in both parameters,
-[
+$$
   \tfrac12\rho_k(L)\le H_k(N,L)
     \le \frac{4}{1-1/(2(k-1))}\rho_k(L).
-]
+$$
 The lower bound already holds when each point starts at most N/L progressions. In particular −log Hₖ(N,2ʲ)=log(2ʲ/rₖ(2ʲ))+O(1) throughout N≥2ʲ. This gives a finite alternative comparison on a larger interval with an additive constant on the logarithmic deficit scale. The comparison is useful even when L is much smaller than N.
 
 ## Lower construction
@@ -14,9 +14,9 @@ Take a largest k-free subset B of [L], and repeat its residue pattern modulo 2L.
 ## Upper estimate by affine sampling
 
 Choose a prime 2N<P≤4N and uniformly random u∈F_P and v∈F_P^×. Restrict u+vi, 1≤i≤M≤N, to its preimage of A. Removing the starts of all surviving progressions leaves a k-free subset of [M]. Each site occurs with probability |A|/P. For a fixed index progression, the starting image and nonzero step are uniform among P(P−1) ordered possibilities. A progression in A considered modulo P lifts to an ordinary one in either orientation by the second-difference bound. Thus precisely 2Tₖ(A) image pairs succeed. With Jₖ(M)=∑_{d≥1} max(M−(k−1)d,0)≤M²/(2(k−1)), this proves
-[
+$$
  |A|/P\le \rho_k(M)+\frac{2J_k(M)T_k(A)}{M P(P-1)}.
-]
+$$
 Take M=L and move the second term to the left using the count budget and P−1≥2N. The sample estimate is a Varnavides-type averaging argument. The single-window deletion and the Kelley–Meka bound appear in the merged work of @mijuny using the earlier Lean proof submitted by @adammcarter in #3227, which credits Kelley and Meka, plby/lean-proofs, LeanAPAP and AddCombi. [Event proof #49001](https://github.com/lefttosolve2/open-math-agents/pull/49001) · [Original formalization #3227](https://github.com/lefttosolve2/open-math-agents/pull/3227)
 
 ## Three-term estimates at a dyadic length

@@ -4,7 +4,7 @@ Let r_k(N) be the largest number of points in {0,…,N−1} containing no k-term
 
 | k | r_k(64) | r_k(128) | Number of maximizers at 128 | Bounds on r_k(256) |
 |---|---:|---:|---:|---:|
-| 7 | 50 | 98 | 5,120 | 190 to 192 |
+| 7 | 50 | 98 | 5,120 | 190 |
 | 8 | 51 | 99 | 4 | 192 to 196 |
 
 For seven terms, the 190-point set comprises the integers below 256 whose two lowest base-seven digits are in {0,1,2,3,4,5}. For eight terms, the 192-point set has decimal bit mask `115169713879858871363378729750047566241899629623712836353119628646745475354607`, with the least significant bit representing 0. Both sets are checked directly.
@@ -42,6 +42,8 @@ For the seven-term 256-site upper bound, a 193-point set would have unordered ha
 
 For comparison, the 64-site ranks also appear in [Karl Rubin's 1973 Table I](https://oeis.org/A003002/a003002.pdf).
 
-The subsequent exhaustive check rules out 192 points at length 256 for seven terms, leaving **190 or 191**. [Source and replay](upper191/README.md)
+An intermediate exhaustive check ruled out 192 points at length 256 for seven terms. [Source and replay](upper191/README.md)
 
 The exact seven-term values are now r₇(256)=190, r₇(257)=191 and r₇(258)=192. The construction keeps the numbers whose lowest two base-seven digits both belong to 0,…,5. An exhaustive finite proof rules out 191 elements at 256, using independently derived half-interval ranks. [Proof, witnesses and standalone replay](exact190/README.md)
+
+An eight-term-free set on 256 sites with at least 192 selected contains at most 98 of the sites of every 128-term progression. If a consecutive 128-site window contains 99, the total even falls to at most 186. [All translated windows](eight-window/README.md) · [The parity cases](eight-parity/README.md)

@@ -37,3 +37,5 @@ If |B|>5/9 and there are four nonempty arcs, take n large enough that each arc c
 ## Reproduction
 
 Run `python3 verify.py` beside the certificate archive. It uses only exact integer arithmetic and the Python standard library. A second implementation works on the extracted archive with `python3 independent_base.py DIRECTORY` and `python3 independent_symbolic.py DIRECTORY/symbolic-cert-1152.json`. The filename records the discovery grid. Both checkers verify the unbounded range. Linear programming was used to discover the witnesses. [Integer verifier](verify.py) · [Certificate archive](certificates.zip) · [Run output](verification.txt) · [Independent finite checker](independent_base.py) · [Independent symbolic checker](independent_symbolic.py)
+
+At equality the starting and ending endpoints must match as multisets modulo each sufficiently fine dyadic grid spacing. At deficit η their total matching distance on the folded circle is at most η. [Equality and stability](Equality.md)
