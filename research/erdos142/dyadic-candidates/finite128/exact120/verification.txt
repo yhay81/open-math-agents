@@ -1,0 +1,1 @@
+70 distinct sites in [1,120]. Checked all 1,740 proper five-term progressions.

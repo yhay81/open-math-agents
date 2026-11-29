@@ -1,0 +1,2 @@
+126 sites, cardinality 75, endpoint width 4. 3 reflected endpoint pairs, 4 parity cases, 4 groups, 4 distinct quarter hypergraphs; all 2029 pieces agree with direct cardinality enumeration.
+All 2029 pieces matched the completed transcript, covering 192,466,041 dense masks.

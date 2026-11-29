@@ -95,3 +95,22 @@ These are finite expressions with no extremal-number input. By (1), $I_k(j)/D_k(
  =\liminf_{j\to\infty}\frac{\log(2^j/r_4(2^j))}{\log(2^j/r_3(2^j))},
 \]
 and likewise for limsup and all subsequential limits. In particular the unresolved strict first-crossing comparison is equivalent to the existence of $\eta>0$ with $I_4(j)\ge(1/2+\eta)I_3(j)$ for all sufficiently large $j$. This identifies an exact target for counting, and does not yet give the strict inequality. Direct sampling of such rare events can be expensive. [Crossing equivalence and its endpoint](H2CriticalExponent.md)
+
+## All nonempty layers and tests of smooth proposed profiles
+
+Inequality (1) also holds for **every nonempty layer** with $T\to\infty$, including those near the maximum possible size, without the upper restriction $T\le N^{1-\varepsilon}$. For the upper bound on $s_m$, nonemptiness gives $m\le r_k(N)\le\lceil N/\ell\rceil r_k(\ell)$ by interval partition. Hence $m\le \beta N$ (also immediate when $\beta=1$), so the additive $m$ costs at most an absolute factor in the preceding proof. For the other inequality consider first $\log(N/T)\le4kD(j)$. The dyadic indices of $N$ and $T$ differ by $O_k(1+D(j))$. Use $s_m\ge r_k(N)$ and (2) directly. Otherwise $Q=o(N)$ and
+\[
+ \frac{m}{aN}\le\exp[-4kD(j)/(k-1)+D(j)+O_k(1+D(j)^{1/u})]=o(1).
+\]
+The period construction applies verbatim. It also proves nonemptiness in that case.
+
+For the exact dyadic diagonal $N=2^{kj}$, $m=2^{(k-1)j}$, let $v_j=s_m(N)/N$. The proofs give constants $A,B,K>0$ depending only on $k$ with
+\[
+ A\rho_{j+\lceil K j^{1/u}\rceil}\le v_j
+ \le B\rho_{j-\lceil K\log(2+j)\rceil}
+\]
+for all large $j$. Use the period construction for the first inequality and the affine-grid construction for the second; $D(j)=O_k(j^{1/u})$ and $\rho_i$ is nonincreasing. Consequently for any proposed positive $f_j$ whose values at shifts $|h|=O(j^{1/u})$ stay within fixed factors of $f_j$, one has
+\[
+ \rho_j=\Theta(f_j)\quad\Longleftrightarrow\quad v_j=\Theta(f_j).
+\]
+For the reverse direction use the bounds on $v$ at $j-\lceil 2Kj^{1/u}\rceil$ and $j+\lceil 2K\log(2+j)\rceil$, whose shifted endpoints lie on opposite sides of $j$. This tests, for example, every profile $j^b\exp(-c j^{1/u})$ including its polynomial correction, in a single deterministic sparse counting problem per exponent.

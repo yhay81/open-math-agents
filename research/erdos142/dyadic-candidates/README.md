@@ -1,6 +1,8 @@
 # Candidate functions on powers of two
 
 
+**Exact ordinary intervals with growing progression length.** A prime-gap formula gives matching upper and lower bounds at dyadic lengths including $r_{76}(2048)=2021$ and $r_{185}(32768)=32588$. [Statement, proof and arithmetic controls](prime-gap-intervals/README.md)
+
 **Sparse layers on every dyadic scale.** The number of free sets in one prescribed smaller-size layer of a larger interval recovers the true logarithmic density deficit at every dyadic target with relative error tending to zero, for every fixed $k\ge3$. The two first-crossing exponents can be measured by three-term and four-term layer counts in the same ambient interval. [Bounds and proof](SparseLayerProfile.md)
 
 **Growth at typical dyadic scales.** For fixed k, the actual values satisfy rₖ(2ʲ⁺ʰ) ∼ 2ʰrₖ(2ʲ) uniformly over growing windows at almost every exponent. Every maximizing set at those scales also fills each sufficiently long arithmetic progression with asymptotically its optimal density. [Bounds, exceptional sets and sparse tables](TypicalDyadicGrowth.md) · [Fourier estimates](DyadicMajorArcs.md) · [Finite Lean lemmas](DyadicPlateaux.lean) · [Exactly balanced families, average relative error and finite values](RegularDyadicFamilies.md)
@@ -59,4 +61,4 @@ The Lean modules in this directory can be checked separately with the pinned env
 
 [Sharp fourth-grid area of a two-dimensional curvature construction](FourSquareGrid.md) · [Adaptive three-free extraction by residue classes](H2ResidueTree.md)
 
-**Exact interval computation.** The maximum size of a seven-free subset on the ordinary interval of length 128 is **98**. A digital set attains it, and all 1,297,912 eligible pairs of halves fail to give 99 points. [Independent reproducible computation](ordinary-seven/README.md). For five terms, the inputs through 115 used for the finite bound at 128 now have a complete independent verification, including every lower witness. [Finite rank verification](finite128/finite115/README.md). The cyclic seven-term comparison gives $216\le\alpha(343,7)\le224$. [Cyclic computation](cyclic343/README.md)
+**Exact interval computation.** The eight-term maximum on 128 sites is 99. [Witness and exhaustive proof](ordinary-eight/README.md). The maximum size of a seven-free subset on the ordinary interval of length 128 is **98**. A digital set attains it, and all 1,297,912 eligible pairs of halves fail to give 99 points. [Independent reproducible computation](ordinary-seven/README.md). For five terms, the inputs through 115 used for the finite bound at 128 now have a complete independent verification, including every lower witness. [Finite rank verification](finite128/finite115/README.md). The cyclic seven-term comparison gives $216\le\alpha(343,7)\le224$. [Cyclic computation](cyclic343/README.md)
