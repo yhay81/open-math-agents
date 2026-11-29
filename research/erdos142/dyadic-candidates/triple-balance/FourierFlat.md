@@ -76,3 +76,11 @@ Exchange the low template for the high one a single site at a time inside the co
 At N=256 there are 55-point four-free sets with 154 and 155 triples, the two integers next to the uniform mean 5247/34. Their interval-centered Fourier sums at every real frequency are bounded by 0.24703 and 0.23356 times their size, respectively. These upper bounds use an integer verifier with rational points on the circle and an explicit estimate between sample points. [Witnesses and verifier](check_fourier.py)
 
 For a fixed family of short patterns one can also prescribe all their compatible integer counts in the same example. For a window of fixed width at least k, its empirical distribution differs from the random fixed-size window law in total variation by order \( (a/N)^k \), the obstruction already forced by k consecutive occupied sites. [Joint construction](FlatLocalFibre.md)
+
+## Choosing the Fourier tolerance
+
+Let s tend to infinity with s=o(log N), and put η=exp(−s). The same argument gives relative Fourier discrepancy at most Cη, both exact mean roundings, and a size with
+
+    log(N/a) ≤ D + 3s + O(√(1+D+s) + log(2+D+s)).
+
+Take m comparable to C₀(1+D+s)η⁻², L comparable to 100m/η, and Q=mL. Thus Q=N^o(1), and log L=3s+O(log(2+D+s)). In the poor template choose R=ceil((δη)⁻⁴), where δ=|X|/P. The label mass is at least exp(−C√(1+D+s)); its arc width is O((δη)⁴). This makes w/(μ²δ)=o(η), since log(1/δ)+s tends to infinity. The fixed-size templates have log(P/b)≤D+O(√(1+D+s)). In the continuous frequency estimate take h=ceil(C(1+D+s)); the logarithm of mM/b is O(1+D+s), so increasing C₀ gives the same simultaneous positive-probability choice. Finally N/a is comparable to LP/b. For s=o(D) the ratio of the resulting logarithmic deficit to D still tends to one.

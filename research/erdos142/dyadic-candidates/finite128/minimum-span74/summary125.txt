@@ -1,0 +1,2 @@
+Span 125: 3,073 pieces, 2 groups, 2 cases and 970,638,680 primary sets.
+Certified r5(125) <= 73.

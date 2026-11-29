@@ -59,3 +59,13 @@ For any positive integer N below the asymptotic threshold, a singleton always ha
 At N=128 a common four-free 30-element set realizes both integers bracketing the exact mean at every size 3 through 25. For a=25 the mean is 3450/127 and every integer from 15 through 28 occurs. The verifier enumerates the small cells and takes exact sums of their possible counts. The Lean files verify the fixed-size mean and the intermediate-value argument for exchanges. The thinning and the adjustable-cell construction above are paper proofs. [Finite verifier](check_finite.py) · [Fixed-size mean](FixedSizeMean.lean) · [Single exchanges](TripleBalance.lean)
 
 [Integer correction in Lean](ExactFilling.lean) · [Simultaneous local pattern counts](LocalPatterns.md)
+
+## Lean components of the first-crossing reduction
+
+The parent reduction separates the existence of a large set at the rounded mean from the remaining upper estimate for sets at that mean. Its target refers to the exact fixed-size expectation for three-element edges. [Official reduction #60558](https://github.com/lefttosolve2/open-math-agents/pull/60558)
+
+The following local components have been checked with Lean 4.33.1. The three-copy construction and fixed-size sampling use ordinary positive differences. The adjustable-cell construction gives all integer counts in a continuous range at one cardinality. The mean theorem combines the two sampling endpoints, the exchange bound and those cells. [Three copies](ThreeCopies.lean) · [Sampled triple pairs](SampleTriplePairs.lean) · [Fixed-size endpoints](LocalSamples.lean) · [Adjustable cells](TripleCells.lean) · [Mean from two hosts](MeanFromCells.lean) · [Exchange bound](SharpExchange.lean) · [Count conversion](StartStep.lean) · [Official predicate adapter](OfficialBridge.lean)
+
+The prime-field affine filter gives a weighted lower bound for retained sites minus a multiple of their triples. A thickened three-free set supplies an explicit filter whose directed triple count is at most the number of labels times the squared width. [Affine averaging](AffineThinning.lean) · [Thickened filter](BlockMask.lean)
+
+The local fixed-cardinality rich cell and the combined finite rounding theorem now take the two parent sets directly. The ordinary low-triple filter bounds both the number of retained sites and their triple count. [Rich cell](RichCell.lean) · [From sampled parents to a rounded count](NearFromSamples.lean) · [Ordinary affine bound](NatThinning.lean)

@@ -1,0 +1,18 @@
+width 25 size 16 masks 22413
+width 25 size 17 masks 893
+width 25 size 18 masks 2
+width 25 size 19 masks 0
+width 26 size 16 masks 122894
+width 26 size 17 masks 11570
+width 26 size 18 masks 270
+width 26 size 19 masks 0
+exhausted sparse 0 size 2 cases so far 1
+exhausted sparse 0 size 3 cases so far 5
+exhausted sparse 0 size 4 cases so far 15
+exhausted sparse 1 size 2 cases so far 16
+exhausted sparse 1 size 3 cases so far 20
+exhausted sparse 1 size 4 cases so far 30
+exhausted sparse 3 size 2 cases so far 31
+exhausted sparse 3 size 3 cases so far 35
+exhausted sparse 3 size 4 cases so far 45
+45 cases, 389756020 dense triples, zero completions

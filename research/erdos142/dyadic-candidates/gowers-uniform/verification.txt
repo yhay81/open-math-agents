@@ -1,0 +1,6 @@
+N=256 k=4 size=49 E=25789 U2/alpha=0.617318
+N=1024 k=4 size=131 E=312927 U2/alpha=0.544766
+N=4096 k=4 size=348 E=3779204 U2/alpha=0.485291
+N=256 k=5 size=71 E=104875 U2/alpha=0.487590 U3/alpha=0.928622
+N=512 k=5 size=124 E=480616 U2/alpha=0.449527 U3/alpha=0.931148
+N=1024 k=5 size=210 E=1956910 U2/alpha=0.417460 U3/alpha=0.950431

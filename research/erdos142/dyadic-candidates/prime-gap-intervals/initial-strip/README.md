@@ -79,3 +79,5 @@ At the wider scale of p/log p every individual column has either at most εp or 
 At the one-logarithm scale a dense column is forced to contain every site at prime length, and every interior site under the corresponding composite budget. Only the possibility that all columns are thin remains in this argument. [Dense column argument](DenseColumn.md) · [Spacing of fragments](ColumnFragments.md)
 
 A hitting set of near-minimum size must repeat many macroscopic differences. The corresponding lower bound for their additive energy also applies when every column is thin. [Transport estimate and Sidon consequence](TransportEnergy.md)
+
+Macroscopic limits with conditional atoms have uniform integer-slope line components. A singular continuous model shows a limitation of the moving-window constraints alone. At intermediate scales one can quantify horizontal uniformity within narrow bands of physical columns. [Graph constraints](LimitGraphs.md) · [Atomic components](LimitAtoms.md) · [Diffuse example](DiffuseLimitBarrier.md) · [Intermediate scales](IntermediateColumns.md)

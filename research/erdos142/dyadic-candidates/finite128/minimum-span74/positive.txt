@@ -1,0 +1,1 @@
+Actual 64-point witness recovered in [1,128] in both parity orientations.

@@ -2,3 +2,5 @@
 36 3979 five-piece diagrams after inheritance, 3960 integer exclusions, 19 unexcluded
 72 2893 five-piece diagrams after inheritance, 2854 integer exclusions, 39 unexcluded
 144 5889 five-piece diagrams after inheritance, 5810 integer exclusions, 79 unexcluded
+288 grid sites: 11881 oriented lifts, 6152 distinct proofs, 159 unexcluded canonical diagrams.
+576 grid sites: 23865 oriented lifts, 6370 distinct proofs, 319 unexcluded canonical diagrams.
