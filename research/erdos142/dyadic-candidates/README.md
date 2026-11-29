@@ -5,17 +5,23 @@
 
 **Exact ordinary intervals with growing progression length.** A prime-gap formula gives matching upper and lower bounds at dyadic lengths including $r_{76}(2048)=2021$ and $r_{185}(32768)=32588$. [Statement, proof and arithmetic controls](prime-gap-intervals/README.md)
 
+**Allowing a limited number of progressions.** For fixed k, the maximum density with at most N/L progressions per member on average is within absolute constant factors of rₖ(L)/L on every larger interval. [Matching construction and upper bound](FewProgressions.md)
+
 **Sparse layers on every dyadic scale.** The number of free sets in one prescribed smaller-size layer of a larger interval recovers the true logarithmic density deficit at every dyadic target with relative error tending to zero, for every fixed $k\ge3$. The two first-crossing exponents can be measured by three-term and four-term layer counts in the same ambient interval. [Bounds and proof](SparseLayerProfile.md)
 
 **Growth at typical dyadic scales.** For fixed k, the actual values satisfy rₖ(2ʲ⁺ʰ) ∼ 2ʰrₖ(2ʲ) uniformly over growing windows at almost every exponent. Every maximizing set at those scales also fills each sufficiently long arithmetic progression with asymptotically its optimal density. [Bounds, exceptional sets and sparse tables](TypicalDyadicGrowth.md) · [Fourier estimates](DyadicMajorArcs.md) · [Finite Lean lemmas](DyadicPlateaux.lean) · [Exactly balanced families, average relative error and finite values](RegularDyadicFamilies.md)
 
 **Sizes of typical free subsets.** For fixed $k\ge5$ at almost every dyadic exponent, twice the mean size of a uniform $k$-free subset approximates the maximum with ratio tending to one. At every prescribed size, a typical free set has expected symmetric difference $o(r_k(N))$ from a uniform subset of a genuine near-maximum free set. [Entropy, counting estimates and coupling](TypicalFreeSets.md)
 
+**Four-term first crossings.** A growing-width local probability relaxation and degree-six SOS both permit all the configurations a true upper proof must rule out. [Simultaneous conditioned moment bounds](H2LocalObstruction.md)
+
 **Uniform tests and finite obstructions.** A large progression-free set can match the interval on any predetermined finite family of bounded tests. A separate four-term construction also realizes many parallel triples for every short displacement. [Test bounds](FlatTests.md) · [Simultaneous six-point patterns](FlatPopularSix.md). If both short residue classes modulo five have 18 sites in a five-free subset of [1,128], its exact maximum is 73. [Enumeration and witness](finite128/short-fibers/README.md)
 
 For fixed k, write Rₖ(j)=rₖ(2ʲ). No matching explicit upper and lower profile is known from this work for k≥3.
 
 **Both parameters powers of two.** For k=2ᵃ and a≥3, the true value rₖ(2²ᵃ⁻¹) attains the disjoint-block upper bound precisely when k−1 is prime. A prime-gap formula gives exact answers across a strip of dyadic lengths, including r₁₆(128)=119, r₃₂(512)=496 and r₂₅₆(32768)=32638. [Criterion, proof and examples](DyadicHoles.md) · [All interval lengths, with Lean](MersenneSaturation.md) · [Reproducible checks](check_dyadic_holes.py)
+
+**Counting optimizers before the square.** When an interval of length nM can be hit by M points, all optimal sets are counted by an explicit quasi-polynomial for fixed M. On every sufficiently large dyadic N there is an explicit dyadic progression length near N/log N with exp(Θ((log N)²)) distinct maximizing sets. [Dyadic choice and count](prime-gap-intervals/local-rigidity/DyadicCounting.md) · Its leading asymptotic also holds for M growing below log n. [Complete classification](prime-gap-intervals/local-rigidity/SingletonEnumeration.md) · [All possible final partial blocks](prime-gap-intervals/local-rigidity/SingletonTails.md)
 
 **An exact boundary case.** If p is the least prime with p(p−1)≥2ʲ, the true value is exactly rₚ(2ʲ)=2ʲ−⌊2ʲ/p⌋. This family has p growing with j. The event’s fixed-k asymptotic remains open. [Proof, examples and prior work](PrimeLength.md) · [Lean verification](PrimeLength.lean)
 

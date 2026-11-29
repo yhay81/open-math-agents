@@ -1,5 +1,7 @@
 # An adjacent jump of matched power-law order
 
+The polynomial-coordinate bound improves the larger jump to Ω(√N/(log N)²), with the same upper bound (1+o(1))√N. Selection from the two candidates using the prime and interval length gives Ω(√N/(log N)⁴) with an absolute threshold constant. [New proof](../initial-strip/PolynomialRectangle.md)
+
 Fix a large interval length $N$, and let $P(t)$ denote the largest prime at most $t$. Let $K$ be the least integer with $P(K)(K-1)\ge N$. Write $k=K-2$. The rectangle bound implies that one of the two adjacent increments $r_{k+1}(N)-r_k(N)$ and $r_{k+2}(N)-r_{k+1}(N)$ is at least
 \[
  (1/2-o(1))\sqrt N\,\exp[-3\sqrt{2\log N}].

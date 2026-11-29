@@ -1,5 +1,7 @@
 # The initial strip above the prime-square boundary
 
+For prime progression length p the exact plateau extends at least c p/(log p)³ sites after p(p−1), with all maximizing sets classified. A break occurs by C p/log p. A corresponding logarithmic upper bound also holds for the first break at composite lengths. [Lower bound and classification](PolynomialColumn.md) · [Prime plateau exit](PlateauExit.md) · [Composite exit bound](CompositeBreak.md)
+
 Let $p$ be prime, $0\le s\le p$ and $N=p(p-1)+s$. Let $f(N,p)$ be the minimum size of a subset of $[0,N)$ meeting every ordinary $p$-term arithmetic progression of positive step. There is an absolute constant $c>0$ such that, for all sufficiently large primes,
 $$
  f(p(p-1)+s,p)=p+s-1\qquad(0\le s\le c\sqrt p/\log p).

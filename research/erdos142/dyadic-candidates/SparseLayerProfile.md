@@ -21,6 +21,8 @@ The thresholds in $N$ may depend on $\varepsilon$. In particular, the quotient o
 
 For a prescribed dyadic target $2^j$, one can use $N=2^{kj}$ and $m=2^{(k-1)j}$. This gives *exactly* $T=2^j$ with integer parameters. Both sides of (1) therefore concern computable finite counts. The upper and lower bounds agree to leading order for the logarithmic density deficit. Determining its size as an elementary function of $j$ remains open. The sparse-layer count may itself be expensive.
 
+For three terms the error relative to the logarithmic deficit is at most O(j^(−1/24)) using the merged Kelley–Meka formalization. A separate progression-count comparison gives an additive O(1) at every dyadic target. [Details and published refinements](FewProgressions.md)
+
 ## Two inputs
 
 Write $\rho_i=r_k(2^i)/2^i$. Splitting in half makes $D(i)$ nondecreasing. The no-carry product $r_k(2^{i+h})\ge r_k(2^i)r_k(2^{h-1})$, for $h\ge1$, and the Rankin–O'Bryant lower bound give
