@@ -1,0 +1,72 @@
+190-, 191- and 192-point witnesses passed direct verification
+16 direct row maxima and 170 affine controls passed
+left empty 2 right empty 0 0
+left empty 2 right empty 1 0
+left empty 2 right empty 4 0
+left empty 2 right empty 5 0
+left empty 2 right empty 6 0
+left empty 3 right empty 0 0
+left empty 3 right empty 1 0
+left empty 3 right empty 4 0
+left empty 3 right empty 5 0
+left empty 3 right empty 6 0
+left empty 4 right empty 0 0
+left empty 4 right empty 1 0
+left empty 4 right empty 5 0
+left empty 4 right empty 6 0
+left empty 5 right empty 0 0
+left empty 5 right empty 1 0
+left empty 5 right empty 4 0
+left empty 5 right empty 6 0
+left empty 6 right empty 0 0
+left empty 6 right empty 1 0
+left empty 6 right empty 4 0
+left empty 6 right empty 5 0
+22 admissible pairs, none reached 191
+7 terms, 128 split 49+49: 5120 oriented masks
+7 terms, 128 split 50+48: 0 oriented masks
+98 + 93, 5120 examined, no extension
+7 terms, 128 split 49+48: 920584 oriented masks
+7 terms, 128 split 50+47: 0 oriented masks
+97 + 94, 920584 examined, no extension
+7 terms, 128 split 48+48: 2670 oriented masks
+7 terms, 128 split 49+47: 5962 oriented masks
+7 terms, 128 split 50+46: 0 oriented masks
+96 + 95, 8632 examined, no extension
+7 terms, 128 split 49+46: 805038 oriented masks
+7 terms, 128 split 50+45: 0 oriented masks
+95 + 96, 805038 examined, no extension
+all cases except the two central-quarter orientations closed
+adjacent weight 48, four-bit prefix 0, kept 0, complete compatible positive halves 0
+adjacent weight 48, four-bit prefix 1, kept 0, complete compatible positive halves 0
+adjacent weight 48, four-bit prefix 2, kept 0, complete compatible positive halves 0
+adjacent weight 48, four-bit prefix 3, kept 50, complete compatible positive halves 0
+adjacent weight 48, four-bit prefix 4, kept 0, complete compatible positive halves 0
+adjacent weight 48, four-bit prefix 5, kept 49, complete compatible positive halves 0
+adjacent weight 48, four-bit prefix 6, kept 35, complete compatible positive halves 0
+adjacent weight 48, four-bit prefix 7, kept 109, complete compatible positive halves 0
+adjacent weight 48, four-bit prefix 8, kept 0, complete compatible positive halves 0
+adjacent weight 48, four-bit prefix 9, kept 6, complete compatible positive halves 0
+adjacent weight 48, four-bit prefix 10, kept 45, complete compatible positive halves 0
+adjacent weight 48, four-bit prefix 11, kept 824, complete compatible positive halves 0
+adjacent weight 48, four-bit prefix 12, kept 0, complete compatible positive halves 0
+adjacent weight 48, four-bit prefix 13, kept 374, complete compatible positive halves 0
+adjacent weight 48, four-bit prefix 14, kept 186, complete compatible positive halves 0
+adjacent weight 48, four-bit prefix 15, kept 431, complete compatible positive halves 0
+adjacent weight 47, four-bit prefix 0, kept 0, complete compatible positive halves 0
+adjacent weight 47, four-bit prefix 1, kept 220, complete compatible positive halves 0
+adjacent weight 47, four-bit prefix 2, kept 383, complete compatible positive halves 0
+adjacent weight 47, four-bit prefix 3, kept 4832, complete compatible positive halves 0
+adjacent weight 47, four-bit prefix 4, kept 187, complete compatible positive halves 0
+adjacent weight 47, four-bit prefix 5, kept 4800, complete compatible positive halves 0
+adjacent weight 47, four-bit prefix 6, kept 3597, complete compatible positive halves 0
+adjacent weight 47, four-bit prefix 7, kept 11317, complete compatible positive halves 0
+adjacent weight 47, four-bit prefix 8, kept 60, complete compatible positive halves 0
+adjacent weight 47, four-bit prefix 9, kept 2214, complete compatible positive halves 0
+adjacent weight 47, four-bit prefix 10, kept 5307, complete compatible positive halves 0
+adjacent weight 47, four-bit prefix 11, kept 41775, complete compatible positive halves 0
+adjacent weight 47, four-bit prefix 12, kept 1253, complete compatible positive halves 0
+adjacent weight 47, four-bit prefix 13, kept 27793, complete compatible positive halves 0
+adjacent weight 47, four-bit prefix 14, kept 14853, complete compatible positive halves 0
+adjacent weight 47, four-bit prefix 15, kept 35573, complete compatible positive halves 0
+r_7(256) = 190

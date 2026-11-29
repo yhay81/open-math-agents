@@ -64,3 +64,5 @@ Near zero, |φ(t)|≤exp(−a t²) for some a>0. Indeed 1−|φ(t)|² is the exp
 For d≤3 condition on all but the first coordinate. Strong convexity bounds the length of the preimage of any interval of width Δ by O(√Δ): split at the minimum into monotone pieces and integrate the lower derivative growth along each one. The resulting bound O(N^(1−1/d)) in fixed dimension is smaller than the displayed optimized scale.
 
 Finally, write d₀=√(2 ln N/ln(1/β)). The exact excess of d ln(1/β)+2 ln N/d above its minimum is ln(1/β)(d−d₀)²/d. For d≤2d₀ this gives the factor √d≤√(2d₀). For d>2d₀ the excess is at least d ln(1/β)/4 and absorbs the larger square root. Since β≤5/9, this proves the claimed dyadic upper bound. The matching lower bound is the concentration and random-direction argument on the explicit board. [Construction](FourArc.md)
+
+For unions of any number of open cells on a grid of denominator 6 through 18, the same 5/9 upper bound has separate integer certificates. [Grid proof and verification](aligned-arcs/README.md)

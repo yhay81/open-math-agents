@@ -5,7 +5,7 @@
 
 **Exact ordinary intervals with growing progression length.** A prime-gap formula gives matching upper and lower bounds at dyadic lengths including $r_{76}(2048)=2021$ and $r_{185}(32768)=32588$. [Statement, proof and arithmetic controls](prime-gap-intervals/README.md)
 
-**Allowing a limited number of progressions.** For fixed k, the maximum density with at most N/L progressions per member on average is within absolute constant factors of rₖ(L)/L on every larger interval. [Matching construction and upper bound](FewProgressions.md)
+**Allowing a limited number of progressions.** For fixed k, the maximum density with at most N/L progressions per member on average is within absolute constant factors of rₖ(L)/L on every larger interval. [Matching construction and upper bound](FewProgressions.md) · [Bounded-degree integer sets and fractional coloring](RelativeProgressionDegree.md)
 
 **Sparse layers on every dyadic scale.** The number of free sets in one prescribed smaller-size layer of a larger interval recovers the true logarithmic density deficit at every dyadic target with relative error tending to zero, for every fixed $k\ge3$. The two first-crossing exponents can be measured by three-term and four-term layer counts in the same ambient interval. [Bounds and proof](SparseLayerProfile.md)
 
