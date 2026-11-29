@@ -64,3 +64,7 @@ The Lean modules in this directory can be checked separately with the pinned env
 [Sharp fourth-grid area of a two-dimensional curvature construction](FourSquareGrid.md) · [Adaptive three-free extraction by residue classes](H2ResidueTree.md)
 
 **Exact interval computation.** The eight-term maximum on 128 sites is 99. [Witness and exhaustive proof](ordinary-eight/README.md). The maximum size of a seven-free subset on the ordinary interval of length 128 is **98**. A digital set attains it, and all 1,297,912 eligible pairs of halves fail to give 99 points. [Independent reproducible computation](ordinary-seven/README.md). For five terms, the inputs through 115 used for the finite bound at 128 now have a complete independent verification, including every lower witness. [Finite rank verification](finite128/finite115/README.md). The cyclic seven-term comparison gives $216\le\alpha(343,7)\le224$. [Cyclic computation](cyclic343/README.md)
+
+**Fixed seven-term length.** At N=256 the digit construction attains the true maximum of 190. Two more consecutive interval lengths give 191 and 192. [Exact proof and reproducible certificates](dyadic256/exact190/README.md)
+
+**The first departure from the prime plateau.** If s₀ is the first offset above p(p−1) admitting more than (p−1)² points without a p-term progression, then c p/(log p)^14 ≤ s₀ ≤ C p/log p. [Lower bound](prime-gap-intervals/initial-strip/DyadicColumn.md) · [Upper bound](prime-gap-intervals/initial-strip/PlateauExit.md)

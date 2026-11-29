@@ -43,3 +43,5 @@ For the seven-term 256-site upper bound, a 193-point set would have unordered ha
 For comparison, the 64-site ranks also appear in [Karl Rubin's 1973 Table I](https://oeis.org/A003002/a003002.pdf).
 
 The subsequent exhaustive check rules out 192 points at length 256 for seven terms, leaving **190 or 191**. [Source and replay](upper191/README.md)
+
+The exact seven-term values are now r₇(256)=190, r₇(257)=191 and r₇(258)=192. The construction keeps the numbers whose lowest two base-seven digits both belong to 0,…,5. An exhaustive finite proof rules out 191 elements at 256, using independently derived half-interval ranks. [Proof, witnesses and standalone replay](exact190/README.md)

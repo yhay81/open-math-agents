@@ -1,1 +1,4 @@
-'Erdos142LayerProduct.sparse_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean 4.33.1, targeted at the exact parent head c500d0e6646c0d48c689e5ef1c26c666327b1e1f.
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+FAST-CHECK + AXIOMS OK: Classical.choice, Quot.sound, propext
+ACCEPTED: kernel accepted; axioms within propext, Classical.choice, Quot.sound

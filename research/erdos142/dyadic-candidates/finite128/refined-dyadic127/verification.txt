@@ -1,0 +1,2 @@
+m 115 r 67 cap at 127,128 74 75 D 18451 a 10644 B(r) 143178 supporting slope 17574/7 old deduction 2067 first improved upper 619421643 additional doubled term 296321781130001122
+uniform peak deductions [116864, 117141, 117141, 117142, 117142] final upper 619421365 integer rejection margin 1060139275664
