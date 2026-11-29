@@ -10,7 +10,7 @@ It vanishes at all threshold configurations above. Compare the two thresholds ad
 
 Conversely, a unit difference visits all low digits in $p$ steps, and a nonzero difference divisible by $p$ visits all ordinates of its fixed column. Hence the stated templates all work. Exhaustive enumeration independently finds 27 examples at $p=3$ and 3,125 at $p=5$. [Enumeration source](check_cyclic_blockers.cpp)
 
-The full equivalence between the templates and the maximum cyclic progression-free sets passed the Lean 4.33.1 kernel with warnings treated as errors. Its axiom report contains only propext, Classical.choice and Quot.sound. [Combined theorem](CyclicRigidity.lean) · [Moving one column](ColumnRigidity.lean) · [Cyclic digit carry](CyclicColumnTranslation.lean) · [Converse and extraction](CyclicColumnStructure.lean)
+The full equivalence between the templates and the maximum cyclic progression-free sets passed the Lean 4.33.1 kernel with warnings treated as errors. Its axiom report contains only propext, Classical.choice and Quot.sound. [Counting the actual maximum cyclic sets](PrimeSquareExtremalCount.lean) · [Counting the templates](TemplateCount.lean) · [Combined classification theorem](CyclicRigidity.lean) · [Moving one column](ColumnRigidity.lean) · [Cyclic digit carry](CyclicColumnTranslation.lean) · [Converse and extraction](CyclicColumnStructure.lean)
 
 ## Consequences for the cube
 
