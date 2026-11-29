@@ -1,6 +1,8 @@
 # Candidate functions on powers of two
 
 
+**Exact triple counts at near-extremal sizes.** For fixed k≥4 and all sufficiently large powers of two, some common k-free set contains, at each prescribed size up to a threshold, subsets attaining both integers next to the random triple-count mean. The threshold recovers the true logarithmic density deficit with relative error tending to zero. At 128 points the finite test realizes both integers at sizes 3 through 25. [Theorem and checks](triple-balance/ExactTripleCounts.md)
+
 **Adjacent lengths on every large dyadic interval.** At an explicitly specified index near the square root, changing the progression length by one changes the extremal size by $N^{1/2+o(1)}$. [Two-sided bounds and finite example](prime-gap-intervals/rectangle/dyadic-jump.md)
 
 **Exact ordinary intervals with growing progression length.** A prime-gap formula gives matching upper and lower bounds at dyadic lengths including $r_{76}(2048)=2021$ and $r_{185}(32768)=32588$. [Statement, proof and arithmetic controls](prime-gap-intervals/README.md)

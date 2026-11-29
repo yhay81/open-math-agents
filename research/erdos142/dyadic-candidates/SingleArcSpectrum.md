@@ -1,0 +1,31 @@
+# The sharp single-arc threshold for the compact tripling test
+
+Write ‖x‖ for distance to the nearest integer and T(x)=3x on the circle. For an open arc B, consider the existence of one positive integer M such that for every compact K⊂B there is some C_K with
+
+    ∑_{j=0}^{t−1} ‖2M T^j(d)‖² ≤ C_K
+
+whenever a±T^j(d)∈K for 0≤j≤t. The quantifiers include all real centres a, all d and all finite t.
+
+Let t=0110100110010110… be the fixed point beginning in 0 of the binary substitution μ(0)=01, μ(1)=10. Define α by its ternary expansion with digits 2t_i. The property holds exactly for arcs of length less than 2α≈0.6098750562. The number α and the discrete spectrum below it were previously identified by Akiyama and Kaneko, *Multiplicative analogue of Markoff–Lagrange spectrum and Pisot numbers*, Theorem 3.1. Below is a self-contained symbolic proof of the single-arc application. [Primary source](https://arxiv.org/pdf/1911.06170)
+
+## Periodic orbits below α
+
+Normalize a binary word by complementing all its digits when its first digit is 1. For a ternary expansion using only 0 and 2, the normalized binary word, with digits doubled, represents the distance of its value to the nearest integer.
+
+Every normalized shift of t is at most t in lexicographic order. For an even shift 2i the normalized word is μ applied to the normalized shift i; μ preserves order and commutes with complementation. At an odd shift the normalized first three digits are either 001 or 010, both strictly below 011. Halving a positive even shift eventually reaches an odd one. The digits t_i are the parities of the binary digit sums s₂(i) by the substitution formulas. For any proposed eventual period h choose arbitrarily large m with m−s₂(h−1) even. The indices 2^m−h and 2^m have digit-sum parities 0 and 1, contradicting that period. Thus α is irrational.
+
+Consider a periodic binary word all of whose normalized shifts are ≤t. It is either constant or contains no run of three equal letters: a longer run following the opposite letter would yield normalized prefix 0111. If two successive doubles (equal adjacent digits) start at distance h, normalize starting one digit before the first double. For h=3 this yields 011011, and for h≥5 it yields 0110101. Both exceed t. Distances 1 are ruled out by the absence of triples. Thus all doubles have the same parity of starting position in the bi-infinite periodic word. By rotating, pair the digits on the other parity so that all pairs are 01 or 10. An alternating word also has this property. The result is μ(v) for a shorter periodic word v, and every normalized shift of v is ≤t by looking at aligned shifts and using μ(t)=t. If doubles occur the least period is even since it must preserve their parity. An alternating word has period two. Induction shows that the periodic cycles are precisely the periodic repetitions of μ^j(0), up to shifts and complementation.
+
+Conversely the constant word is admissible. Substitution preserves admissibility by the even-shift argument and the odd-shift three-digit bound. For j≥1, the word μ^j(0) repeated has least period 2^j: the word is its first half followed by its complement, and the least period divides 2^j. The maximum circle distance on its orbit is strictly below α and tends to α as j→∞, since the unshifted value shares its first 2^j digits with t. Therefore for R<α there are only finitely many periodic tripling points whose whole orbits lie in ‖x‖≤R. Indeed, R<1/3 excludes a ternary digit 1 at any iterate; one can choose 000… at the circle origin. The classification above then applies.
+
+## Uniform finite-chain bound
+
+Fix s<α. Choose a triadic rational R=h/3^q strictly between s and α. On the usual ternary shift form the finite graph of q-digit words with integer values smaller than h or at least 3^q−h. Consecutive words overlap in q−1 digits. Any finite orbit segment in ‖x‖≤s follows this graph. Each periodic path yields a periodic real orbit in ‖x‖≤R. The only ambiguity of an infinite repeated digit word as a circle point is the pair 000… and 222… at 0. Thus there are finitely many periodic paths. Each recurrent strongly connected component is a single directed cycle, as two different internal continuations would give infinitely many periodic paths.
+
+Take 2M divisible by the denominators of all the finitely many periodic orbit points. A finite path visits each strongly connected component at most once. At a time with h' subsequent consecutive steps in a cycle, the first h' ternary digits agree with its periodic point, so ‖2M T^j(x)‖≤2M·3^(−h'). Summing the squares gives a geometric series on each cycle segment. Transient vertices and exits contribute only boundedly many terms. This gives one constant uniform over all lengths, all initial points and all finite segments satisfying ‖T^j(x)‖≤s.
+
+Rotate B to (−s,s) and put b=‖a‖. The allowed differences d form up to two arcs, one around 0 of radius s−b and another around 1/2 of radius s−(1/2−b), omitting nonpositive radii. If there is only one arc, subtract its centre, a fixed point of tripling. The bound just proved applies. If there are two arcs, the radii have sum 2s−1/2, whence ‖2T^j(d)‖<4s−1<1/4. In the representatives x_j of 2T^j(d) nearest to 0, the integer 3x_j−x_{j+1} has absolute value <1 and is zero. Now |x_j|≤3^(j−t)/4, and the same squared energy is bounded by a geometric series. The numerical inequality 4α−1<1/4 already follows from the initial ternary digits 0220.
+
+## Failure including the endpoint
+
+For an arc of halfwidth α and a prescribed M, choose one of the infinitely many distinct periodic orbits constructed above that has a point d with 2Md≠0 in the circle. Its entire symmetric orbit at centre 0 lies strictly inside the arc and is a finite compact K. Repetitions of the period have total squared energy growing linearly. The same K works in every larger concentric arc. The open-arc test without compact localization also fails on the explicit infinite orbit starting at 3α; every term lies strictly inside the arc, and its energy is infinite. In fact a finite energy sum would imply that ‖2M3^jd‖ tends to zero, after which tripling has no carries and forces some 2M3^jd to vanish. This is impossible for irrational d=3α.

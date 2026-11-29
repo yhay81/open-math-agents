@@ -12,6 +12,8 @@ Indeed the row residue fibres modulo $d$ are in bijection with the physical fibr
 
 If $1\le M<p$, summing (1) for $1\le d\le M$ shows that at most $M(h-l)$ unordered pairs of occupied rows have distance greater than $M$. The sum of $M-d$ in that range equals the total $M(M-1)/2$ unordered pairs. In particular $h\ge l$ whenever this estimate applies. Put $v=\lfloor\sqrt{M(h-l)}\rfloor+1$. Among $t_1<\cdots<t_M$ discard $v-1$ points at each end, with nothing asserted when $2v>M+1$. Then $t_{M-v+1}-t_v\le M$: if larger, all $v^2>M(h-l)$ cross pairs between the first and last $v$ rows would have distance greater than $M$. Thus an interval of at most $M+1$ rows contains at least $M-2\lfloor\sqrt{M(h-l)}\rfloor$ of the occupied rows. For $h-l=o(M)$ this column is a vertical segment up to $o(M)$ edits.
 
+There is a finite connection to fixed progression length. If $A$ itself avoids $\ell$-term progressions for an integer $\ell\ge2$, each consecutive run of occupied rows in $T$ has size at most $\ell-1$. The number of runs is $M-|T\cap(T+1)|\le1+h-l$ by (1). Hence each column has at most $(\ell-1)(1+h-l)$ hits. This holds for actual hitting sets at every excess, without an asymptotic assumption.
+
 ## Every nearby integer slope other than the principal one
 
 For fixed $g=k-p$ and an integer $e\ne p$ with $e/p\to1$, the points of $A$ on any one column modulo $e$ number
