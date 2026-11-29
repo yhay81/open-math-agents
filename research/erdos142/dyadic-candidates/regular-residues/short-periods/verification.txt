@@ -1,0 +1,24 @@
+ordinary 24 cap 17
+ordinary 26 cap 18
+cyclic 3 cap 2 lift <= 70 nodes 3
+cyclic 7 cap 4 lift <= 62 nodes 3
+cyclic 9 cap 5 lift <= 60 nodes 3
+cyclic 11 cap 7 lift <= 69 nodes 3
+cyclic 13 cap 8 lift <= 64 nodes 9
+cyclic 15 cap 9 lift <= 70 nodes 11
+cyclic 17 cap 10 lift <= 68 nodes 19
+cyclic 19 cap 11 lift <= 66 nodes 53
+cyclic 21 cap 13 lift <= 67 nodes 33
+cyclic 23 cap 15 lift <= 71 nodes 49
+cyclic 25 cap 17 lift <= 71 nodes 103
+cyclic 27 cap 17 lift <= 68 nodes 79
+cyclic 29 cap 17 lift <= 68 nodes 765
+cyclic 31 cap 17 lift <= 68 nodes 2787
+cyclic 33 cap 17 lift <= 68 nodes 5379
+cyclic 35 cap 17 lift <= 68 nodes 105221
+cyclic 37 cap 19 lift <= 71 nodes 38261
+cyclic 39 cap 20 lift <= 69 nodes 29787
+cyclic 41 cap 22 lift <= 70 nodes 57127
+cyclic 43 cap 23 lift <= 69 nodes 100579
+cyclic 45 cap 23 lift <= 69 nodes 246017
+Every modulus from 2 through 46 except 5 has lift size at most 71.

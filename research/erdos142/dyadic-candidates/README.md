@@ -1,6 +1,8 @@
 # Candidate functions on powers of two
 
 
+**Adjacent lengths on every large dyadic interval.** At an explicitly specified index near the square root, changing the progression length by one changes the extremal size by $N^{1/2+o(1)}$. [Two-sided bounds and finite example](prime-gap-intervals/rectangle/dyadic-jump.md)
+
 **Exact ordinary intervals with growing progression length.** A prime-gap formula gives matching upper and lower bounds at dyadic lengths including $r_{76}(2048)=2021$ and $r_{185}(32768)=32588$. [Statement, proof and arithmetic controls](prime-gap-intervals/README.md)
 
 **Sparse layers on every dyadic scale.** The number of free sets in one prescribed smaller-size layer of a larger interval recovers the true logarithmic density deficit at every dyadic target with relative error tending to zero, for every fixed $k\ge3$. The two first-crossing exponents can be measured by three-term and four-term layer counts in the same ambient interval. [Bounds and proof](SparseLayerProfile.md)

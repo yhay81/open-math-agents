@@ -1,0 +1,14 @@
+113 selected sites verified against every ordinary progression.
+12 sites, 0 holes impossible, final LRAT ID 15
+23 sites, 1 holes impossible, final LRAT ID 172
+34 sites, 2 holes impossible, final LRAT ID 473
+45 sites, 3 holes impossible, final LRAT ID 981
+56 sites, 4 holes impossible, final LRAT ID 1738
+67 sites, 5 holes impossible, final LRAT ID 2702
+78 sites, 6 holes impossible, final LRAT ID 4036
+89 sites, 7 holes impossible, final LRAT ID 5651
+100 sites, 8 holes impossible, final LRAT ID 7608
+111 sites, 9 holes impossible, final LRAT ID 9953
+123 sites, 10 holes impossible, final LRAT ID 12840
+128 sites, 14 holes impossible, final LRAT ID 158388
+r_12(128) = 113

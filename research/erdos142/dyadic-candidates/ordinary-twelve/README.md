@@ -1,0 +1,7 @@
+# Twelve-term progressions on 128 sites
+
+The largest subset of [0,127] avoiding a twelve-term progression contains **113 points**. Its complement can be taken to be {11,22,33,44,55,66,77,88,99,100,101,102,103,115,116}. With thirteen terms the extremal number is 119, so increasing the length from twelve to thirteen adds exactly six points to the maximum. For thirteen terms, disjoint consecutive blocks require nine holes, and deleting a least frequent residue modulo thirteen suffices since all possible positive differences are smaller than thirteen.
+
+To verify the upper bound for twelve terms, use Python 3 and CaDiCaL with text LRAT support. Set the environment variable CADICAL to the executable, or place it on PATH, then run `python3 verify.py`. The verifier checks the 113-point example. It generates a clause for every progression requiring one of its sites to be a hole, and a prefix counter requiring exactly the indicated number of holes. For each earlier certified interval width it adds the implied lower bounds on holes in every translate. It starts without any certified width and verifies every cut in increasing order. An independent reverse-unit-propagation checker certifies each unsatisfiable instance. The last instance rules out fourteen holes. Any smaller hitting set could have been enlarged to fourteen holes.
+
+[Replay](verify.py) · [Encoding](encode.py) · [Proof checker](check_rup.py) · [Verification output](verification.txt)

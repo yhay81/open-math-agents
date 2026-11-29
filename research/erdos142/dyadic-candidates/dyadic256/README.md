@@ -41,3 +41,5 @@ In the seven-term catalogue, all 5,120 maximizers omit exactly one residue modul
 For the seven-term 256-site upper bound, a 193-point set would have unordered half sizes 98+95 or 97+96. All 5,120 and 920,584 possible left masks respectively are tested and none admits the required right half. For eight terms, a 197-point set would require 99+98. In fact every 99-point left mask forbids even a 90-point right half. The verifier enumerates right sites in order using the same terminal-site constraints, disjoint-subset bounds, and suffix rank bounds. For suffixes longer than 64, the exact 128-site maximum and sums of proved bounds on two smaller intervals supply the rank bounds.
 
 For comparison, the 64-site ranks also appear in [Karl Rubin's 1973 Table I](https://oeis.org/A003002/a003002.pdf).
+
+The subsequent exhaustive check rules out 192 points at length 256 for seven terms, leaving **190 or 191**. [Source and replay](upper191/README.md)
