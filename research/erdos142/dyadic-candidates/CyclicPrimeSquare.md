@@ -10,6 +10,8 @@ For completeness, translate a blocking set $B$ to contain the origin. The polyno
 $$P(u,v)=\prod_{(x,y)\in B\setminus\{0\}} (1-xu-yv)$$
 equals one at the origin and zero everywhere else in $\mathbb F_p^2$: the line $xu+yv=1$ must be hit for each nonzero functional. Its sum on the plane is therefore one. Every monomial of total degree less than $2(p-1)$ sums to zero, because at least one exponent is less than $p-1$ and the field sum of that power vanishes (including power zero). Thus $|B|-1\ge2(p-1)$. The two-dimensional blocking inequality and the full extremal equality were separately kernel-checked using Lean 4.33.1. Both axiom reports give propext, Classical.choice and Quot.sound. [Polynomial degree proof](PlaneBlocking.lean) · [Digit bijection, all affine lines and equality](CyclicPrimeSquare.lean)
 
+[Classification of all extremizers](CyclicPrimeSquareRigidity.md) · [Five-term cyclic cube of order 125](cyclic125/README.md)
+
 ## How many progressions beyond the threshold?
 
 If $A$ has $(p-1)^2+s$ points, $s\ge0$, it contains at least $p(p-1)s$ **ordered** nonconstant $p$-term progressions, where starts and differences are elements of the cyclic group. To see this, apply a uniform invertible affine map of the cyclic group to the displayed family of $p^2$ nonvertical and $p$ vertical lines. For any such copy at least $s$ lines are contained in $A$, since adding one point to its complement for every unhit line produces a plane blocking set.

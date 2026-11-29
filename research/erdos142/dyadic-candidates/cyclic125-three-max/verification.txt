@@ -1,0 +1,10 @@
+Checked 60-point witness with residue counts 11 1 16 16 16 and recovered a 12-point completion.
+Canonical first mask indices 0 through 24: 9765625 configurations, no 13-point completion.
+Checked 60-point witness with residue counts 11 1 16 16 16 and recovered a 12-point completion.
+Canonical first mask indices 25 through 49: 9765625 configurations, no 13-point completion.
+Checked 60-point witness with residue counts 11 1 16 16 16 and recovered a 12-point completion.
+Canonical first mask indices 50 through 74: 9765625 configurations, no 13-point completion.
+Checked 60-point witness with residue counts 11 1 16 16 16 and recovered a 12-point completion.
+Canonical first mask indices 75 through 99: 9765625 configurations, no 13-point completion.
+Checked 60-point witness with residue counts 11 1 16 16 16 and recovered a 12-point completion.
+Canonical first mask indices 100 through 124: 9765625 configurations, no 13-point completion.
