@@ -11,3 +11,7 @@ The construction uses finite hypergraph containers, affine supersaturation, Bern
 * The arithmetical extension to all cover exponents below 1/√3 is a paper proof. [Quantitative version](../CoverSpectrum.md)
 
 The individual Lean files were independently checked on Lean 4.33.1. The final declarations report only propext, Classical.choice and Quot.sound. The parent module is distributed in the event's [merged reduction](https://github.com/lefttosolve2/open-math-agents/pull/37005).
+
+## Four descendants ruled out
+
+Under the registered cover step ending in `R1.H1`, the leaves with relative suffixes **R1.H2**, **R1.H2.R1.H2**, **R2.H2**, and **R3.H2** are all false. Each associated reduction proves its target from an H1 and H2. In all four cases the affirmative sibling H1 already has a verified proof. Composing it with the reduction and the checked disproof gives the negation of H2. The file pins the declarations by their fully qualified event names and retains the four sibling proofs under separate namespaces. The corresponding upstream proofs were authored by Kurt Wimmers (@kaleidoKurt), @futurum-dev, Jiho Lee, and @Mapika, respectively. Full source snapshot for those siblings and reductions was 9d02ee9041028415724fb831eff52732f13dfba9. The four results were independently checked on Lean 4.33.1 with warnings treated as errors. Each has the three standard axioms. [Four negations](CoverFrontier.lean) · [Kernel output](verification.txt)
