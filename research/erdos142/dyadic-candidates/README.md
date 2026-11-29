@@ -1,7 +1,7 @@
 # Candidate functions on powers of two
 
 
-**Exact triple counts at near-extremal sizes.** For fixed k≥4 and all sufficiently large powers of two, some common k-free set contains, at each prescribed size up to a threshold, subsets attaining both integers next to the random triple-count mean. The threshold recovers the true logarithmic density deficit with relative error tending to zero. At 128 points the finite test realizes both integers at sizes 3 through 25. [Theorem and checks](triple-balance/ExactTripleCounts.md) · [Matching all fixed local pattern counts](triple-balance/LocalPatterns.md)
+**Exact triple counts at near-extremal sizes.** For fixed k≥4 and all sufficiently large powers of two, some common k-free set contains, at each prescribed size up to a threshold, subsets attaining both integers next to the random triple-count mean. The threshold recovers the true logarithmic density deficit with relative error tending to zero. At 128 points the finite test realizes both integers at sizes 3 through 25. [Theorem and checks](triple-balance/ExactTripleCounts.md) · [Matching all fixed local pattern counts](triple-balance/LocalPatterns.md) · [Exact counts together with uniformity at every real Fourier frequency](triple-balance/FourierFlat.md)
 
 **Adjacent lengths on every large dyadic interval.** At an explicitly specified index near the square root, changing the progression length by one changes the extremal size by $N^{1/2+o(1)}$. [Two-sided bounds and finite example](prime-gap-intervals/rectangle/dyadic-jump.md)
 
