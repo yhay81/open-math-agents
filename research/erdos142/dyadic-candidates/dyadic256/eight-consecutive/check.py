@@ -27,8 +27,8 @@ def main():
         witness = LOWER_128 | (((1 << (n-128))-1) << 128)
         assert witness.bit_count() == n-30 and legal(witness,n)
         print(n,n-30)
-    exact134=21692331044029256060700829928278498197375
-    assert exact134.bit_count()==104 and legal(exact134,134)
+    witness134 = 21692331044029256060700829928278498197375
+    assert witness134.bit_count() == 104 and legal(witness134,134)
     print(134,104)
     for n in range(136,140):
         witness = sum(1<<i for i in range(n) if i%7<6 and i//7%7<6)

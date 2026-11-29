@@ -7,6 +7,7 @@ Write r₅(n) for the largest size of a subset of [1,n] without a five-term arit
 | 123 | 73 | 72 | 4 | 3,970 | 775,587,438 | [Coverage](coverage123.txt) |
 | 126 | 75 | 74 | 4 | 2,029 | 192,466,041 | [Coverage](coverage126.txt) |
 | 127 | 75 | 74 | 4 | 14,005 | 2,264,070,157 | [Coverage](coverage127.txt) |
+| 128 | 75 | 74 | 2 | 6,298 | 1,851,190,431 | [Coverage](coverage128.txt) |
 
 ## Inputs and reductions
 
