@@ -1,0 +1,11 @@
+18: all <=3-piece cases excluded, 1797 of 1800 four-piece cases excluded.
+36: 116280 cases checked, only the specified form retained.
+72 : all 43 other lifts excluded.
+144 : all 43 other lifts excluded.
+Every n=72t with t>=4: 43 symbolic Farkas certificates verified.
+three arcs at 18 1620
+18 1800 1797 3
+36 132 131 1
+72 44 43 1
+144 44 43 1
+44 symbolic children; all 43 nonexceptional Farkas certificates hold for n=18c, c>=16.

@@ -1,5 +1,7 @@
 # The optimal volume with up to three intervals for a four-term curvature inequality
 
+The same sharp bound has now been proved with a fourth arbitrary arc allowed. [Four-arc theorem and two independent certificate checks](four-arbitrary-arcs/README.md)
+
 Let B be the union of at most three open arcs of the unit circle. Suppose f is locally integrable on B and, for a fixed positive integer M and constant c>0, every four-term circle progression remaining in B satisfies
 
     f(x₀)+f(x₃)−f(x₁)−f(x₂) ≥ c dist(Mθ,ℤ)²,

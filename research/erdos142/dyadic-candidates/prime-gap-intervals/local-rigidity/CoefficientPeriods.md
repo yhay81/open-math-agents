@@ -4,7 +4,7 @@ Let $P_M$ denote the least positive quasi-period of $H(n,M)$, defined in [the en
 
 $$\gcd\big(L,R(M-1)\big)\ \mid\ P_M\ \mid\ L.$$
 
-In particular $\log P_M\sim M$. The coefficient of $n^{M-1}$ has least period *exactly* $R$. The coefficient of $n^{M-2}$ can force a higher prime power. Full period $L$ holds for $M\le10$; for $M\le6$ the included program determines the least periods of all coefficient functions. The bounds here do not settle $P_M=L$ for general $M$.
+In particular $\log P_M\sim M$. The coefficient of $n^{M-1}$ has least period *exactly* $R$. The three coefficient functions of degrees $M,M-1,M-2$ have least simultaneous period exactly $Q=\gcd(L,R(M-1))$. Full period $L$ holds for $M\le10$; for $M\le6$ the included program determines the least periods of all coefficient functions. The bounds here do not settle $P_M=L$ for general $M$.
 
 The polynomial for each residue class is unique. Extending its coefficients periodically to all integers, $P_M$ is the least common multiple of their individual periods. In particular $P_M\mid L$.
 
@@ -45,6 +45,36 @@ Fix $p^a\Vert L$ and $b=\min(a,1+v_p(M-1))$. For $b\ge2$ suppose $v_p(P_M)<b$. T
 $$-p^{-(k-1)}\sum_{v\mid l/p^k}\frac{\mu((l/p^k)/v)}v\ne0,$$
 
 since the divisor sum factors into nonzero factors $q^{-e}-q^{-(e-1)}$ over $q^e\Vert l/p^k$. The only other case is $v_p(l)=0$ and $k=1$. Then every divisor term has averaged Bernoulli value $B_2(0)/p^2$, and its total coefficient is again a nonzero product. In either case the mean differs from $F(0)$. Hence $p^b\mid P_M$. The case $b=1$ follows from the preceding coefficient. Taking all prime factors gives the claimed divisibility.
+
+These three leading coefficients also admit the matching upper bound $Q$. Put $Q=g\operatorname{rad}(l)$, which has the stated prime valuations. For a fixed class $n\equiv r\pmod R$, the offset residue words are all translates of $\Phi(i)-ri$ as a family. The invariance follows by adding or subtracting $(n-r)i$ from the tree isometry, just as for $r=0$. Each shape then gives a fixed total least drop $S_r$, with
+$$
+ S_r\equiv (M-1)r-\big(\Phi(M-1)-\Phi(0)\big)\pmod L.
+$$
+The degree-$M-2$ coefficient of $LQ(x)$ in the interpolation formula above is constant on this class (here the polynomial $Q(x)$ is distinct from the integer period $Q$). Its other term is proportional to the Bernoulli average over the translates of $g$ times the units modulo $l$. The distribution of these endpoint residues is invariant under translation by $g\operatorname{rad}(l)$, because adding $\operatorname{rad}(l)$ preserves the units modulo $l$. The integer $Q$ is divisible by $R$, so every constituent and its shift by $Q$ belong to the same class modulo $R$. The Bernoulli average and hence the full coefficient of degree $M-2$ agree on the two constituents. Combined with the lower bound from the preceding paragraphs, this proves the exact joint period. Any additional prime powers in $P_M$ must occur at degree $M-3$ or below.
+
+## A degree bound from the distance between the endpoints
+
+Let $P_{M,j}$ be the least simultaneous period of the coefficients in degrees $M,M-1,\ldots,M-j$. For $2\le j\le M$,
+$$
+ P_{M,j}\;\mid\;
+ \gcd\left(L,\ R\cdot\operatorname{lcm}\big(M-j+1,M-j+2,\ldots,M+j-3\big)\right).
+$$
+For $j=2$ equality holds by the preceding result. At $j=3$, the three integers in the least common multiple are $M-2,M-1,M$. At deeper degrees the bound records how many adjacent drops can link the two endpoint classes.
+
+Fix $p^a\Vert L$ and $1\le b<a$. Put $q=p^b$ and $v=L/p^{a-b}$. Thus $q\mid v$ and $R\mid v$. Suppose the cyclic distance between $0$ and $M-1$ in $\mathbb Z/q\mathbb Z$ exceeds $j-2$. We show that translating $n$ by $v$ preserves all of these coefficient functions. The offset-shape family is constant for $n\equiv r\pmod R$. Use $\Phi(0)=0$ and write $S_r=\sum_i d_i$, where $d_i$ is the least residue of $r+\Phi(i)-\Phi(i+1)$ modulo $L$. Put $Z=\Phi(M-1)-\Phi(0)$. Then $S_r\equiv (M-1)r-Z\pmod L$.
+
+In the interpolation formula set $x=(n-S_r)/L$ and $t=\{(n-(M-1)r+Z)/L\}$. The interpolation average expands as
+$$
+ Q(x)+\sum_{l=2}^M Q^{(l)}(x)
+ \frac{(1-t)(-t)^l+t(1-t)^l}{l!}.
+$$
+The linear term cancels identically. In the coefficient of degree $M-j'$ for $j'\le j$, every varying term is a product of a function of $t$ with a polynomial in $S_r$ of degree at most $j'-l\le j-2$. It suffices to show that the distribution of $Z$ weighted by each product of $h\le j-2$ adjacent drops is invariant under addition of $v$.
+
+For such a product, draw its at most $h$ distinct edges $i\bmod q\longleftrightarrow i+1\bmod q$ on the cycle of residue classes. The endpoints $0$ and $(M-1)\bmod q$ lie in different connected components. Alter $\Phi$ by adding $v$ at every input whose class modulo $q$ is in the component containing $M-1$. This operation permutes the admissible normalized shapes. At primes other than $p$ all coordinates are unchanged. At $p$, two inputs in the same class modulo $q$ receive the same translation. If they are in distinct classes their images differ with valuation below $b$, which addition of a multiple of $q$ preserves. The inverse subtracts $v$ on the same component. The image of $0$ stays fixed. The two ends of each selected edge are shifted together, so every chosen least residue $d_i$ is unchanged, while $Z$ increases by $v$. This proves the weighted invariance and the asserted period for each coefficient.
+
+Finally, let $e$ be the largest $p$-adic valuation of an integer in the interval $[M-j+1,M+j-3]$. If $e+1<a$, choose $b=e+1$. No multiple of $p^b$ lies within $j-2$ of $M-1$. The period $v$ proved above therefore implies $v_p(P_{M,j})\le e+1$. If $e+1\ge a$ the bound follows from $P_{M,j}\mid L$. Applying this at every $p$ gives the formula.
+
+For example, take $M=5\cdot2^{a-2}+1$ with $a\ge3$. Here $2^a\Vert L$, and $M-1$ has distance $2^{a-2}=(M-1)/5$ from the nearest multiple of $2^{a-1}$. Thus every coefficient of degree strictly greater than $M-2-(M-1)/5$ has a common period dividing $L/2$. On this infinite sequence, evidence from any fixed number of leading coefficients cannot certify the full period $L$.
 
 ## Finite values
 

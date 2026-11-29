@@ -39,6 +39,10 @@ def run(m):
             assert sum(C[r][j]*n**j for j in range(m+1)) == direct*factorial(m)*L**m
     if m>=2:
         assert powers[-2]==rad
+        assert lcm(*powers[-3:])==gcd(L,rad*(m-1))
+        for j in range(2,m+1):
+            bound=gcd(L,rad*lcm(*range(m-j+1,m+j-2)))
+            assert bound%lcm(*powers[-j-1:])==0
         units=[u for u in range(L) if gcd(u,L)==1]
         G=C[0][-1];scale=G*m*(m-1)
         for r in range(L):

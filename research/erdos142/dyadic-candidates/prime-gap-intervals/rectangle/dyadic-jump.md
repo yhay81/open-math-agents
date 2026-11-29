@@ -1,5 +1,7 @@
 # An adjacent jump of matched power-law order
 
+A linear estimate near the prime rectangle boundary now gives Ω(√N/(log N)²) even for the selected index. The choice uses only N and the prime threshold with a sufficiently small absolute factor. [Refined selection proof](../initial-strip/ResidueBootstrap.md)
+
 The polynomial-coordinate bound improves the larger jump to Ω(√N/(log N)²), with the same upper bound (1+o(1))√N. Selection from the two candidates using the prime and interval length gives Ω(√N/(log N)⁴) with an absolute threshold constant. [New proof](../initial-strip/PolynomialRectangle.md)
 
 Fix a large interval length $N$, and let $P(t)$ denote the largest prime at most $t$. Let $K$ be the least integer with $P(K)(K-1)\ge N$. Write $k=K-2$. The rectangle bound implies that one of the two adjacent increments $r_{k+1}(N)-r_k(N)$ and $r_{k+2}(N)-r_{k+1}(N)$ is at least
