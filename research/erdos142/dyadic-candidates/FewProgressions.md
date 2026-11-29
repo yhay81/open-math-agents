@@ -30,3 +30,5 @@ A second elementary estimate works on [N] itself. Independently retain points wi
 The finite verification checks 983,050 affine inequalities and 455 density envelopes, including the displayed periodic witnesses. [Standalone Python verification](check_few_progressions.py)
 
 There are also matching estimates in arbitrary finite integer sets of unbounded diameter. They give the worst possible three- or longer-progression-free fraction at bounded mean degree and the largest fractional chromatic number at bounded maximum degree. [Proof](RelativeProgressionDegree.md)
+
+Triple counts differing from the interval benchmark give an explicit discount on the density at a shorter dyadic length. In the four-free case Fox–Pohoata also bounds the branch rich relative to the square of the cardinality. [Proofs and prior work](TripleCountDiscount.md)

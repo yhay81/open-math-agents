@@ -74,3 +74,5 @@ The Lean modules in this directory can be checked separately with the pinned env
 **Fixed seven-term length.** At N=256 the digit construction attains the true maximum of 190. Two more consecutive interval lengths give 191 and 192. [Exact proof and reproducible certificates](dyadic256/exact190/README.md)
 
 **The first departure from the prime plateau.** If s₀ is the first offset above p(p−1) admitting more than (p−1)² points without a p-term progression, then c p/(log p)^14 ≤ s₀ ≤ C p/log p. [Lower bound](prime-gap-intervals/initial-strip/DyadicColumn.md) · [Upper bound](prime-gap-intervals/initial-strip/PlateauExit.md)
+
+**Further four-term tests.** On the 144-grid, five arcs satisfying the curvature inequality occupy at most 81 sites. Tripling the difference of a centered pair gives an exact escape exponent in every dimension. [Five-arc verification](five-arcs/README.md) · [Tripling theorem](TriplingEscape.md) · [Triple-count discount on dyadic intervals](TripleCountDiscount.md)

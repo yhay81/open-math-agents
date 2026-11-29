@@ -1,0 +1,4 @@
+18 6980 five-piece diagrams after inheritance, 6955 integer exclusions, 25 unexcluded
+36 3979 five-piece diagrams after inheritance, 3960 integer exclusions, 19 unexcluded
+72 2893 five-piece diagrams after inheritance, 2854 integer exclusions, 39 unexcluded
+144 5889 five-piece diagrams after inheritance, 5810 integer exclusions, 79 unexcluded
