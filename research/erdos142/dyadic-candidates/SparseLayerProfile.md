@@ -114,3 +114,18 @@ for all large $j$. Use the period construction for the first inequality and the 
  \rho_j=\Theta(f_j)\quad\Longleftrightarrow\quad v_j=\Theta(f_j).
 \]
 For the reverse direction use the bounds on $v$ at $j-\lceil 2Kj^{1/u}\rceil$ and $j+\lceil 2K\log(2+j)\rceil$, whose shifted endpoints lie on opposite sides of $j$. This tests, for example, every profile $j^b\exp(-c j^{1/u})$ including its polynomial correction, in a single deterministic sparse counting problem per exponent.
+
+## The opposite end of the scale
+
+If $k\ge3$ is fixed, $m\to\infty$ and $T=m^{k-1}/N^{k-2}\to0$, the same layer has the explicit asymptotic
+\[
+ \log(N/s_m(N))\sim -m^{-1}\log\Pr([N]_m\text{ is }k\text{-free})
+ \sim \frac{T}{2(k-1)}.
+\]
+Here $[N]_m$ denotes a uniform $m$-subset. To check the constant, the number of positive-difference progressions is $N^2/(2(k-1))+O_k(N)$. Their expected number $\mu$ in the uniform layer is asymptotic to $mT/(2(k-1))$.
+
+First take the independent model with point probability $q\sim m/N$. Pairs of distinct progressions sharing exactly one point number $O_k(N^3)$. Pairs sharing two or more points number $O_k(N^2)$ since the positions of two shared points determine the second progression, and their union contains at least $k+1$ sites. Their joint-probability sum divided by the mean is $O_k(Nq^{k-1}+q)=o(1)$. Janson's inequality bounds the probability of no progression above by $\exp[-(1-o(1))\mathbb E X]$. Positive association of the decreasing avoidance events bounds it below by $(1-q^k)^{\#\mathrm{AP}}=\exp[-(1+o(1))\mathbb E X]$. [Janson, Poisson approximation for large deviations](https://doi.org/10.1002/rsa.3240010209)
+
+For $\mu$ bounded away from zero, take point probabilities $(m\pm h)/N$ with $\sqrt{m\max(1,\mu)}\ll h\ll m$, possible because $\mu=o(m)$. The two binomial sample sizes miss the required side of $m$ with probability $\exp[-\omega(\max(1,\mu))]$ by a Chernoff bound. Since the conditional avoidance probability decreases with sample size, these two independent-model estimates squeeze the logarithm for the uniform layer to $-(1+o(1))\mu$. When $\mu\to0$, the first two Bonferroni bounds in the uniform model suffice. Disjoint pairs contribute $O(\mu^2)$, and overlapping pairs contribute $o(\mu)$ by the same counts. Passing to subsequences covers arbitrary oscillation of $\mu$.
+
+Finally set $L=\log(N/s_m)$ and $I=-m^{-1}\log\Pr([N]_m\text{ is free})$. In the falling products defining $I$, each term is $\int_{s_m}^N (t-i)^{-1}\,dt$, with $0\le i<m$. Thus $L\le I=o(1)$, whence $s_m/N\to1$. Bounding those same integrals by $L/(1-(m-1)/s_m)$ gives $I\sim L$ even when the deficit is smaller than $m/N$.
