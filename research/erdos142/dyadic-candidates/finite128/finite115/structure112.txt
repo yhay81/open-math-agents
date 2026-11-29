@@ -1,0 +1,1 @@
+112 sites, target 67. All 53 physical endpoint pairs, 97 parity cases and 20 projected groups reconstructed independently. Every transcript row has the correct group.

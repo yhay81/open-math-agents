@@ -1,0 +1,1 @@
+The 67-point witness in [1,115] was recovered in both parity orientations.

@@ -1,0 +1,3 @@
+All 115 witnesses have their stated cardinality and omit at least one point from every proper five-term progression.
+The claimed upper entries 102 through 115 agree with monotonicity from (104,64), (108,65), (112,66), (115,67).
+A 68-point example in [1,116] is progression-free; the proven cap at 115 plus one gives the matching upper bound.

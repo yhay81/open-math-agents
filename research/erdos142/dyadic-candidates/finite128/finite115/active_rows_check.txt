@@ -1,0 +1,1 @@
+All conditional AP rows, including empty and forced singleton rows, matched ordinary-coordinate enumeration on 6,000 random partial boards.

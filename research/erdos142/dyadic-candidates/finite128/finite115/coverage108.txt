@@ -1,0 +1,3 @@
+97 distinct endpoint/parity cases in 20 groups.
+18,285,599 dense masks counting shared groups once.
+All 66-point candidates excluded in [1,108].

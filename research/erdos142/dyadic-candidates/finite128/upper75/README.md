@@ -28,3 +28,5 @@ c++ -O3 -std=c++20 positive.cpp -o positive
 ```
 
 The same coverage check accepts the recorded `verification.txt`. The executable also supports `--group 0` through `--group 1248` after its length and target arguments. Each group regenerates the constraints before searching. The machine-independent checksums apply to the supplied text and source files. [Recorded enumeration](verification.txt) [Coverage report](coverage.txt) [Independent endpoint report](endpoints.txt) [Positive control](positive.txt) [SHA-256 hashes](SHA256SUMS)
+
+The needed local ranks through 115 also have a complete source-independent replay. [Local upper bounds and witnesses](../finite115/README.md)

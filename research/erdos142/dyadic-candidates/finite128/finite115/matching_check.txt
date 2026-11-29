@@ -1,0 +1,1 @@
+Matching and greedy singleton clique check reproduced 1500 exact maxima and excluded 1500 next sizes on independent random instances.
