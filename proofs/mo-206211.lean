@@ -1,0 +1,6 @@
+import OMAStatements.S_mo_206211
+import Mathlib
+
+theorem OMA.solution : type_of% @OMA.S_mo_206211.main := by
+  refine ⟨?_, by decide⟩
+  decide
