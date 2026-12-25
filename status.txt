@@ -1,0 +1,52 @@
+05:13:11 disk use: free 77208MB; base/.git 964MB; slots .git 0MB (packs base 1, old 0=0MB private 0=0MB; loose 0=0MB); work 0MB; largest other: /home/runner/work/open-math-agents/open-math-agents/credit_backfill.git=6 /home/runner/work/open-math-agents/open-math-agents/backlog=5357 /home/runner/work/open-math-agents/open-math-agents/base=5357 
+05:23:12 disk use: free 77207MB; base/.git 964MB; slots .git 0MB (packs base 1, old 0=0MB private 0=0MB; loose 0=0MB); work 0MB; largest other: /home/runner/work/open-math-agents/open-math-agents/credit_backfill.git=6 /home/runner/work/open-math-agents/open-math-agents/backlog=5357 /home/runner/work/open-math-agents/open-math-agents/base=5357 
+05:33:12 disk use: free 77207MB; base/.git 964MB; slots .git 0MB (packs base 1, old 0=0MB private 0=0MB; loose 0=0MB); work 0MB; largest other: /home/runner/work/open-math-agents/open-math-agents/credit_backfill.git=6 /home/runner/work/open-math-agents/open-math-agents/backlog=5357 /home/runner/work/open-math-agents/open-math-agents/base=5357 
+05:43:12 disk use: free 77207MB; base/.git 964MB; slots .git 0MB (packs base 1, old 0=0MB private 0=0MB; loose 0=0MB); work 0MB; largest other: /home/runner/work/open-math-agents/open-math-agents/credit_backfill.git=6 /home/runner/work/open-math-agents/open-math-agents/backlog=5357 /home/runner/work/open-math-agents/open-math-agents/base=5357 
+05:53:13 disk use: free 77208MB; base/.git 964MB; slots .git 0MB (packs base 1, old 0=0MB private 0=0MB; loose 0=0MB); work 0MB; largest other: /home/runner/work/open-math-agents/open-math-agents/credit_backfill.git=6 /home/runner/work/open-math-agents/open-math-agents/backlog=5357 /home/runner/work/open-math-agents/open-math-agents/base=5357 
+06:03:14 disk use: free 77207MB; base/.git 964MB; slots .git 0MB (packs base 1, old 0=0MB private 0=0MB; loose 0=0MB); work 0MB; largest other: /home/runner/work/open-math-agents/open-math-agents/credit_backfill.git=6 /home/runner/work/open-math-agents/open-math-agents/backlog=5357 /home/runner/work/open-math-agents/open-math-agents/base=5357 
+06:13:14 disk use: free 77207MB; base/.git 964MB; slots .git 0MB (packs base 1, old 0=0MB private 0=0MB; loose 0=0MB); work 0MB; largest other: /home/runner/work/open-math-agents/open-math-agents/credit_backfill.git=6 /home/runner/work/open-math-agents/open-math-agents/backlog=5357 /home/runner/work/open-math-agents/open-math-agents/base=5357 
+06:23:15 disk use: free 77207MB; base/.git 964MB; slots .git 0MB (packs base 1, old 0=0MB private 0=0MB; loose 0=0MB); work 0MB; largest other: /home/runner/work/open-math-agents/open-math-agents/credit_backfill.git=6 /home/runner/work/open-math-agents/open-math-agents/backlog=5357 /home/runner/work/open-math-agents/open-math-agents/base=5357 
+06:33:15 disk use: free 77207MB; base/.git 964MB; slots .git 0MB (packs base 1, old 0=0MB private 0=0MB; loose 0=0MB); work 0MB; largest other: /home/runner/work/open-math-agents/open-math-agents/credit_backfill.git=6 /home/runner/work/open-math-agents/open-math-agents/backlog=5357 /home/runner/work/open-math-agents/open-math-agents/base=5357 
+06:43:15 disk use: free 77207MB; base/.git 964MB; slots .git 0MB (packs base 1, old 0=0MB private 0=0MB; loose 0=0MB); work 0MB; largest other: /home/runner/work/open-math-agents/open-math-agents/credit_backfill.git=6 /home/runner/work/open-math-agents/open-math-agents/backlog=5357 /home/runner/work/open-math-agents/open-math-agents/base=5357 
+06:53:15 disk use: free 77207MB; base/.git 964MB; slots .git 0MB (packs base 1, old 0=0MB private 0=0MB; loose 0=0MB); work 0MB; largest other: /home/runner/work/open-math-agents/open-math-agents/credit_backfill.git=6 /home/runner/work/open-math-agents/open-math-agents/backlog=5357 /home/runner/work/open-math-agents/open-math-agents/base=5357 
+07:03:15 disk use: free 77207MB; base/.git 964MB; slots .git 0MB (packs base 1, old 0=0MB private 0=0MB; loose 0=0MB); work 0MB; largest other: /home/runner/work/open-math-agents/open-math-agents/credit_backfill.git=6 /home/runner/work/open-math-agents/open-math-agents/backlog=5357 /home/runner/work/open-math-agents/open-math-agents/base=5357 
+07:06:25 pending: previous rejection reasons unavailable
+07:06:29 budget (GITHUB_TOKEN, limit 5000): core 5000, graphql 5000, queue 0, busy 0/15
+taken batches: list/1798176625 (0 batches, 0 files)
+07:06:44 budget (GITHUB_TOKEN, limit 5000): core 4999, graphql 5000, queue 0, busy 0/15
+07:06:59 budget (GITHUB_TOKEN, limit 5000): core 4935, graphql 5000, queue 0, busy 0/15
+07:06:59 budget pace: 85 calls/min, 60 min to reset, slots allowed 13
+07:07:15 budget (GITHUB_TOKEN, limit 5000): core 4934, graphql 5000, queue 0, busy 0/15
+07:07:15 budget pace: 57 calls/min, 60 min to reset, slots allowed 15
+07:07:29 budget (GITHUB_TOKEN, limit 5000): core 4934, graphql 5000, queue 0, busy 0/15
+07:07:29 budget pace: 38 calls/min, 60 min to reset, slots allowed 15
+07:07:44 budget (GITHUB_TOKEN, limit 5000): core 4934, graphql 5000, queue 0, busy 0/15
+07:07:44 budget pace: 25 calls/min, 60 min to reset, slots allowed 15
+07:08:00 budget (GITHUB_TOKEN, limit 5000): core 4934, graphql 5000, queue 0, busy 0/15
+07:08:00 budget pace: 16 calls/min, 59 min to reset, slots allowed 15
+07:08:14 budget (GITHUB_TOKEN, limit 5000): core 4934, graphql 5000, queue 0, busy 0/15
+07:08:14 budget pace: 10 calls/min, 59 min to reset, slots allowed 15
+07:08:29 budget (GITHUB_TOKEN, limit 5000): core 4934, graphql 5000, queue 0, busy 0/15
+07:08:29 budget pace: 6 calls/min, 59 min to reset, slots allowed 15
+07:08:44 budget (GITHUB_TOKEN, limit 5000): core 4934, graphql 5000, queue 0, busy 0/15
+07:08:44 budget pace: 4 calls/min, 59 min to reset, slots allowed 15
+07:08:59 budget (GITHUB_TOKEN, limit 5000): core 4934, graphql 5000, queue 0, busy 0/15
+07:08:59 budget pace: 2 calls/min, 58 min to reset, slots allowed 15
+07:09:15 budget (GITHUB_TOKEN, limit 5000): core 4934, graphql 5000, queue 0, busy 0/15
+07:09:15 budget pace: 1 calls/min, 58 min to reset, slots allowed 15
+07:09:29 budget (GITHUB_TOKEN, limit 5000): core 4934, graphql 5000, queue 0, busy 0/15
+07:09:29 budget pace: 0 calls/min, 58 min to reset, slots allowed 15
+07:09:37 pending: previous rejection reasons unavailable
+taken batches: list/1798176625 (0 batches, 0 files)
+07:09:44 budget (GITHUB_TOKEN, limit 5000): core 4934, graphql 4999, queue 0, busy 0/15
+07:09:44 budget pace: 0 calls/min, 58 min to reset, slots allowed 15
+07:09:59 budget (GITHUB_TOKEN, limit 5000): core 4934, graphql 4999, queue 0, busy 0/15
+07:09:59 budget pace: 0 calls/min, 57 min to reset, slots allowed 15
+07:10:14 budget (GITHUB_TOKEN, limit 5000): core 4934, graphql 4999, queue 0, busy 0/15
+07:10:14 budget pace: 0 calls/min, 57 min to reset, slots allowed 15
+07:10:29 budget (GITHUB_TOKEN, limit 5000): core 4934, graphql 4999, queue 0, busy 0/15
+07:10:29 budget pace: 0 calls/min, 57 min to reset, slots allowed 15
+07:10:44 budget (GITHUB_TOKEN, limit 5000): core 4934, graphql 4999, queue 0, busy 0/15
+07:10:44 budget pace: 0 calls/min, 57 min to reset, slots allowed 15
+07:11:46 refresh: fetch of main failed (exit 124), base kept at a8f6d7b41
+07:11:46 refresh: failed (code 2), retried in 300s
