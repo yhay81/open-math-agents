@@ -1,0 +1,9 @@
+import OMAStatements.S_mo_356257
+import Mathlib
+
+theorem OMA.solution : type_of% @OMA.S_mo_356257.main := by
+  intro a b
+  refine ⟨?_, ?_, ?_⟩
+  · simp [Matrix.det_fin_two]
+  · simp [Matrix.det_fin_two]
+  · simp [Matrix.det_fin_two]
